@@ -3,6 +3,7 @@
 
 import { client, reportSanityError } from "./client";
 import { urlForImage } from "./image";
+import { isGonePath } from "@/lib/gone-paths";
 import { SERVICE_FETCH_OPTIONS } from "@/components/services/page-builder/data";
 import type { SanityImage } from "./legacy-services";
 
@@ -72,7 +73,6 @@ const PINNED = [
   "rpa-services",
   "data-warehouse",
   "email-marketing",
-  "iot-services",
 ];
 
 const CARDS_QUERY = `{
@@ -116,7 +116,9 @@ export async function getServiceListingCards(): Promise<ServiceListingCard[]> {
       ...pages.filter((page) => !legacyPaths.has(page.urlPath)),
     ].map(toCard);
     const sanityPaths = new Set(fromSanity.map((card) => card.urlPath));
-    return pinnedFirst([...fromSanity, ...HAND_BUILT.filter((card) => !sanityPaths.has(card.urlPath))]);
+    const cards = [...fromSanity, ...HAND_BUILT.filter((card) => !sanityPaths.has(card.urlPath))];
+    // Removed services still have Sanity documents; don't link to their 410s.
+    return pinnedFirst(cards.filter((card) => !isGonePath(`/services/${card.urlPath.trim()}`)));
   } catch (error) {
     reportSanityError("Loading service cards", error);
     return pinnedFirst(HAND_BUILT);

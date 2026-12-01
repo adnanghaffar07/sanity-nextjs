@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
+import { isGonePath } from "@/lib/gone-paths";
 
 // Known spam/abuse sources (Tor exit nodes and other bad actors flagged from lead-form submissions).
 const BLOCKED_IPS = new Set([
@@ -22,116 +23,6 @@ const BLOCKED_IPS = new Set([
   "171.25.193.38",
   "185.220.101.98",
 ]);
-
-// Service pages that were permanently removed. Served as 410 Gone so search
-// engines drop them from the index faster than a 404. Matched without regard to
-// case: the list is lowercased below, and so is the requested path.
-const GONE_PATHS = new Set([
-  "/services/crm-setup-integration/sugar-crm",
-  "/services/cloud-accounting-services/xero-cloud-accounting-services",
-  "/services/cloud-accounting-services/quickbooks-cloud-accounting-services",
-  "/services/automation-integration/n8n-automation",
-  "/services/automation-integration/corezoid-automation",
-  "/services/automation-integration/ifttt-automation",
-  "/services/automation-integration/zapier-automation",
-  "/services/headless-cms-development-services/sanity-headless",
-  "/services/automation-integration/make-automation",
-  "/services/website-analytics/gtml-google-tag-manager",
-  "/services/website-analytics/hotjar-analytics",
-  "/services/page-auth-verification/docuSign-services",
-  "/services/data-warehouse/keboola",
-  "/services/data-warehouse/bigquery-datawarehouse",
-  "/services/data-warehouse/airbyte",
-  "/services/process-orchestration/camunda-process-orchestration",
-  "/services/process-orchestration",
-  "/services/ecommerce-development/zencart",
-  "/services/ecommerce-development/opencart",
-  "/services/payment-platforms/gocardless",
-  "/services/email-marketing/sendpulse",
-
-  "/services/headless-cms-development-services/hygraph-headless",
-  "/services/headless-cms-development-services/storyblock-headless",
-  "/services/headless-cms-development-services/contentful-headless",
-  "/services/headless-cms-development-services/strapi-headless-services",
-  "/services/headless-cms-development-services/wordpress-headless",
-
-  "/services/qa-testing-services/web-qa-testing",
-  "/services/qa-testing-services/mobile-app-testing",
-  "/services/qa-testing-services/automation-testing",
-  "/services/qa-testing-services/web-app-testing-services",
-  "/services/qa-testing-services/apm-sanitry",
-  "/services/qa-testing-services/google-lighthouse-vitals",
-  "/services/qa-testing-services/sonar-code-review",
-  "/services/qa-testing-services/wcag-accessibility",
-
-  "/services/mobile-app-development-services/flutter-mobile-development-services",
-  "/services/mobile-app-development-services/mobile-app-audit-rescue-service",
-  "/services/mobile-app-development-services/swift",
-
-  "/services/rpa-services/robomotion",
-  "/services/rpa-services/uipath",
-  "/services/rpa-services/automation-anywhere",
-  "/services/rpa-services/ant-works",
-
-  "/services/ml-services/predictive-analytical-service",
-  "/services/ml-services/document-recognition",
-  "/services/ml-services/image-video-service",
-  "/services/ml-services/instabase",
-
-  "/services/ai-devops/cicd",
-  "/services/ai-devops/terraform",
-  "/services/ai-devops/jenkins",
-  "/services/ai-devops/docker",
-
-  "/services/headless-ecommerce/sanity-headless-ecommerce",
-  "/services/headless-ecommerce/bigcommerce-headless",
-  "/services/headless-ecommerce/shopify-headless",
-
-  "/services/ecommerce-development/magento",
-  "/services/ecommerce-development/shopify",
-  "/services/ecommerce-development/prestashop",
-  "/services/ecommerce-development/bigcommerce",
-
-  "/services/payment-platforms/stripe-payment-services",
-  "/services/payment-platforms/paypal-payment-services",
-  "/services/payment-platforms/rapyd",
-  "/services/payment-platforms/online-payment-platform",
-  "/services/payment-platforms/escrow",
-
-  "/services/page-auth-verification/kinde-authentication-services",
-  "/services/page-auth-verification/twilio-authentication-services",
-  "/services/page-auth-verification/twilio-verification-services",
-  "/services/page-auth-verification/twilio-number-verification-services",
-  "/services/page-auth-verification/kyc-process",
-
-  "/services/web-scraping/apify-web-data-scraping-services",
-  "/services/web-scraping/scrapy-cloud-services",
-  "/services/web-scraping/selenium",
-  "/services/web-scraping/puppeter",
-  "/services/web-scraping/texau",
-
-  "/services/low-code-no-code/bubble.io",
-  "/services/low-code-no-code/airtable",
-  "/services/low-code-no-code/tabidoo",
-  "/services/low-code-no-code/retool",
-
-  "/services/crm-setup-integration/salesforce",
-
-  "/services/managed-services/joomla-managed-service",
-  "/services/managed-services/sanity-headles-managed-services",
-  "/services/managed-services/digital-transformation-managed-services",
-  "/services/managed-services/wordpress-woocomerce-managed-service",
-  "/services/managed-services/digital-all-in",
-
-  "/services/website-analytics/ga4-google-analytics",
-  "/services/email-marketing/sendgrid",
-  "/services/website-analytics/amplitude-analytics",
-  "/services/email-marketing/mailchimp",
-  "/services/email-marketing/brevo",
-  "/services/data-warehouse/data-quality",
-  "/services/email-marketing/klaviyo",
-  "/services/data-warehouse/etl",
-].map((path) => path.toLowerCase()));
 
 const GONE_HTML = `<!DOCTYPE html>
 <html lang="en">
@@ -168,8 +59,7 @@ export function middleware(req: NextRequest) {
     return new NextResponse("Access denied.", { status: 403 });
   }
 
-  const pathname = req.nextUrl.pathname.replace(/\/+$/, "").toLowerCase();
-  if (GONE_PATHS.has(pathname)) {
+  if (isGonePath(req.nextUrl.pathname)) {
     return new NextResponse(GONE_HTML, {
       status: 410,
       headers: {

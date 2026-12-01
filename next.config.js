@@ -1,5 +1,8 @@
 const nextConfig = {
   trailingSlash: false,
+  // Don't 308 "/services/" to "/services": serve the page at both. Canonical
+  // tags still point search engines at the slash-less URL.
+  skipTrailingSlashRedirect: true,
   swcMinify: true,
 
   compiler: {
