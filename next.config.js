@@ -146,7 +146,9 @@ const nextConfig = {
 
       // 🆕 Fix duplicates & typos
       {
-        source: "/services//:slug*",
+        // ":slug+", not ":slug*": with skipTrailingSlashRedirect, ":slug*"
+        // also matches "/services/" and redirects it to itself forever.
+        source: "/services//:slug+",
         destination: "/services/:slug*",
         permanent: true,
       },
