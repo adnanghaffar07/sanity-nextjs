@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { isGonePath } from "@/lib/gone-paths";
 
-// Known spam/abuse sources (Tor exit nodes and other bad actors flagged from lead-form submissions).
+// Known spam/abuse sources (Tor exit nodes and other bad actors flagged from lead-form submissions). 
 const BLOCKED_IPS = new Set([
   "185.220.100.251",
   "185.220.100.248",
