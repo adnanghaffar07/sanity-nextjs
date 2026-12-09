@@ -265,6 +265,19 @@ const nextConfig = {
         permanent: true,
       },
 
+      // Blog slug had a space; renamed in Sanity. Both forms, since the space
+      // may arrive encoded (%20) or decoded.
+      {
+        source: "/blogs/what-is%20ai-sales-automation",
+        destination: "/blogs/what-is-ai-sales-automation",
+        permanent: true,
+      },
+      {
+        source: "/blogs/what-is ai-sales-automation",
+        destination: "/blogs/what-is-ai-sales-automation",
+        permanent: true,
+      },
+
       // 🛠️ Technology & General Expertise
       {
         source: '/rapid-application-development',
