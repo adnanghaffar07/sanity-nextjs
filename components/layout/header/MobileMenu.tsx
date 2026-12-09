@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { AiOutlineClose } from "react-icons/ai";
-import { CONTACT_URL, MOBILE_ABOUT_LINKS, MOBILE_SERVICE_LINKS, PHONE, TOP_LINKS, type NavLink } from "./nav-links";
+import { BOOKING_URL, MOBILE_ABOUT_LINKS, MOBILE_SERVICE_LINKS, PHONE, TOP_LINKS, type NavLink } from "./nav-links";
 
 const rowClass = "flex items-center px-5 py-3 text-gray-800 hover:bg-gray-50 transition-colors";
 const subLinkClass = "block px-8 py-2 text-sm text-gray-700 hover:bg-gray-100 transition-colors";
@@ -115,13 +115,13 @@ export default function MobileMenu({ open, onClose }: { open: boolean; onClose: 
               <span>{PHONE.label}</span>
             </Link>
             <Link
-              href={CONTACT_URL}
+              href={BOOKING_URL}
               onClick={close}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center w-full px-4 py-3 border border-gray-300 text-gray-800 rounded-xl hover:bg-gray-50 transition-colors"
             >
-              Contact Us
+              Book a Consultation
             </Link>
           </div>
         </div>

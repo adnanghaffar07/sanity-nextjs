@@ -91,7 +91,9 @@ export const MOBILE_ABOUT_LINKS: NavLink[] = [
 export const TOP_LINKS: NavLink[] = [
   { href: "/blogs", label: "Blogs" },
   { href: "/technologies", label: "Technologies" },
+  { href: "/contact", label: "Contact Us" },
 ];
 
 export const PHONE = { href: "tel:+1-850-558-4691", label: "850 558 4691" };
-export const CONTACT_URL = "https://calendly.com/adnanghaffar";
+// Booking calendar, labelled "Book a Consultation" (Contact Us goes to /contact).
+export const BOOKING_URL = "https://calendly.com/adnanghaffar";

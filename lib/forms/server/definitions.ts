@@ -34,6 +34,13 @@ export const FORM_DEFINITIONS: Record<FormId, FormDefinition> = {
     captcha: true,
     crmTags: [WEBSITE_LEAD, "contact page"],
   },
+  // Service is sent as lookingFor, the visitor's answer as message.
+  "service-inquiry": {
+    required: ["name", "email", "lookingFor", "message"],
+    captcha: true,
+    crmTags: [WEBSITE_LEAD, "service inquiry"],
+    autoReply: "inquiry",
+  },
   "marketing-audit": {
     required: ["name", "email", "company", "lookingFor", "message"],
     captcha: true,

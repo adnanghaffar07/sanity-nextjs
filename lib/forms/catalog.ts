@@ -9,6 +9,8 @@ export const FORMS = {
   "contact-form": { title: "Contact form (footer & home page)", audience: "website" },
   "greeting-popup": { title: "Greeting popup", audience: "website" },
   "contact-page": { title: "Contact page", audience: "website" },
+  // Short form near the bottom of the Google Ads service pages.
+  "service-inquiry": { title: "Service page inquiry", audience: "website" },
   "marketing-audit": { title: "Marketing automation audit", audience: "website" },
   "mobile-quote": { title: "Mobile app: free quote", audience: "website" },
   "mobile-consultation": { title: "Mobile app: free consultation", audience: "website" },

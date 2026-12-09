@@ -13,14 +13,23 @@ import { CtaBanner, SpecialOfferBanner, UpdatedSpecialOfferBanner } from "./Bann
 import { ContentItemsSection, ExampleServicesSection, SubServiceCards, ToolsSection } from "./CardSections";
 import { IndustriesServe, IndustriesWeQA } from "./IndustrySections";
 import { DeliveryOptions, ProjectCycleQA, ProjectCycleStages, QaDelivery } from "./CycleSections";
+import { leadPageFor } from "@/components/services/lead/lead-pages";
+import ServiceCtaBand from "@/components/services/lead/ServiceCtaBand";
+import ServiceInquirySection from "@/components/services/lead/ServiceInquirySection";
 
 export default function LegacyServicePage({ service: s }: { service: LegacyService }) {
   // The "turn vision" and "transform business" banners show their image only
   // when the page also has a special offer image (as they always have).
   const bannerImages = Boolean(s.specialOffersSection?.offerImg);
+  // Google Ads landing pages get their own inquiry form and calls to action
+  // (lead-pages.ts): "Request a Quote" after the logos, "Discuss Your Project"
+  // after the main service details, and the form before the FAQ.
+  const lead = leadPageFor(s.urlPath);
 
   return (
-    <div className="bg-white">
+    // A lead page has its own form near the bottom, so the site-wide footer
+    // form is skipped (see DeferredFormDisplay).
+    <div className="bg-white" {...(lead ? { "data-hide-footer-form": "" } : {})}>
       {s.jsonLd && (
         <script
           type="application/ld+json"
@@ -31,6 +40,7 @@ export default function LegacyServicePage({ service: s }: { service: LegacyServi
       <ServiceHero service={s} />
       {s.toolsLogoSection && <ToolLogos section={s.toolsLogoSection} />}
       {s.clientsSection && <ClientLogos section={s.clientsSection} />}
+      {lead && <ServiceCtaBand page={lead} variant="quote" />}
       {s.introductionSection && <IntroSection intro={s.introductionSection} points={s.introductionDescArray} />}
       {s.designSection && <DesignSection section={s.designSection} />}
       {s.customSoftwareSection && <ServiceAccordion section={s.customSoftwareSection} imageSide="left" />}
@@ -47,6 +57,7 @@ export default function LegacyServicePage({ service: s }: { service: LegacyServi
           contained
         />
       )}
+      {lead && <ServiceCtaBand page={lead} variant="discuss" />}
       {s.turnVision && <CtaBanner banner={s.turnVision} showImage={bannerImages} action="consultation" compactImage />}
       {s.transBusiness && s.showCaseStudies !== true && (
         <div className="px-6 md:px-16 py-10 md:py-16">
@@ -102,6 +113,7 @@ export default function LegacyServicePage({ service: s }: { service: LegacyServi
         <PlainTextSection heading={s.summarySection.summaryHeading} text={s.summarySection.summaryMessage} narrow />
       )}
       {s.callToActionSection?.callToActionHeading && <CallToActionSection section={s.callToActionSection} />}
+      {lead && <ServiceInquirySection page={lead} />}
       {s.faqSection && <ServiceFaq faqSection={s.faqSection} />}
     </div>
   );
