@@ -15,13 +15,15 @@ export default async function ServiceCaseStudy({ slug }: { slug: string }) {
   const name = study.title.trim();
 
   return (
-    <article className="lg:mt-10 overflow-hidden rounded-2xl bg-white ring-1 ring-slate-200">
+    // Same corners and shadow as the form card beside it. isolate makes the rounded
+    // clip apply to the image too, so its corners stay smooth.
+    <article className="isolate overflow-hidden rounded-3xl bg-white shadow-xl shadow-slate-900/5 ring-1 ring-slate-200 lg:mt-10">
       {study.image && (
-        <div className="relative aspect-[16/9] bg-slate-100">
+        <div className="relative aspect-[16/9] overflow-hidden rounded-t-3xl bg-slate-100">
           <SanityImage image={study.image} alt="" fill sizes="(min-width: 1024px) 420px, 100vw" className="object-cover" />
         </div>
       )}
-      <div className="p-6">
+      <div className="p-6 sm:p-8">
         <p className="text-xs font-semibold uppercase tracking-wider text-[#1D92FB]">Case study</p>
         <h3 className="mt-2 text-xl font-bold text-[#0B1F33]">{name}</h3>
         {study.description && <p className="mt-2 text-base leading-7 text-slate-700">{study.description}</p>}
