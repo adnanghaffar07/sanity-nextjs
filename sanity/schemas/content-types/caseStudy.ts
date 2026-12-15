@@ -51,6 +51,27 @@ export const caseStudy = defineType({
       description: "Brand colour used for highlights on the page, as a hex code, e.g. #1D92FB.",
     }),
 
+    defineField({
+      name: "keyResults",
+      title: "Key results",
+      type: "array",
+      group: "content",
+      description:
+        "Figures shown under \"Project highlights\" below the top image, and on the service pages that feature this case study. Only add figures that are true and on record: measured results, delivery facts, or public ratings with their date. Up to 4.",
+      validation: (r) => r.max(4),
+      of: [
+        {
+          type: "object",
+          name: "keyResult",
+          fields: [
+            defineField({ name: "value", title: "Figure", type: "string", description: "E.g. \"30%\" or \"4.7★\".", validation: (r) => r.required() }),
+            defineField({ name: "label", title: "What it measures", type: "string", description: "E.g. \"faster deliveries\".", validation: (r) => r.required() }),
+          ],
+          preview: { select: { title: "value", subtitle: "label" } },
+        },
+      ],
+    }),
+
     // ── About & overview ─────────────────────────────────────────────────────
     reuse("projectscopecontent", { title: "About this project", group: "overview", description: "Paragraph under \"About This Project\"." }),
     reuse("projectGoalsSection", { title: "Project goals", group: "overview", description: "This section only shows when it has content." }),

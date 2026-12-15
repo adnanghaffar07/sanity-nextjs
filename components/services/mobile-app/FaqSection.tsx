@@ -192,7 +192,7 @@ export default function FaqSection() {
         {/* Trust Indicators */}
         <div className="mt-8 pt-8 border-t border-gray-100">
           <div className="flex flex-wrap justify-center gap-8 text-sm text-gray-500">
-            <span>✨ 500+ happy clients</span>
+            <span>✨ 200+ happy clients</span>
             <span>🔒 NDA protected</span>
             <span>⚡ 24/7 support available</span>
           </div>

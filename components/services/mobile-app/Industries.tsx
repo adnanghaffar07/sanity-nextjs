@@ -64,7 +64,7 @@ const Industries = () => {
                                 <div className="text-sm text-gray-500">Industries Covered</div>
                             </div>
                             <div className="text-center">
-                                <div className="text-3xl font-bold text-[#1D92FB]">100+</div>
+                                <div className="text-3xl font-bold text-[#1D92FB]">350+</div>
                                 <div className="text-sm text-gray-500">Projects Delivered</div>
                             </div>
                             <div className="text-center">

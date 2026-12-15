@@ -97,7 +97,7 @@ export default function CeoVision() {
                                 {/* Partnership Metrics */}
                                 <div className="grid grid-cols-3 gap-4">
                                     <div className="text-center">
-                                        <div className="text-2xl font-bold mb-1">50+</div>
+                                        <div className="text-2xl font-bold mb-1">200+</div>
                                         <div className="text-xs text-gray-300">Clients</div>
                                     </div>
                                     <div className="text-center">

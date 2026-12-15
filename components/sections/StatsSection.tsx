@@ -10,8 +10,8 @@ import experienceIcon from "@/public/experience.png";
 
 const STATS = [
   { icon: industriesIcon, number: 15, label: "Industries Served" },
-  { icon: clientsIcon, number: 80, label: "Global Clients" },
-  { icon: projectsIcon, number: 100, label: "Successful Projects" },
+  { icon: clientsIcon, number: 200, label: "Global Clients" },
+  { icon: projectsIcon, number: 350, label: "Successful Projects" },
   { icon: experienceIcon, number: 7, label: "Years of Experience" },
 ];
 

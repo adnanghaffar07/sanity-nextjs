@@ -4,7 +4,7 @@ const STATS = [
   {
     imageSrc: "/stats1.png",
     alt: "Software Development",
-    text: "We are trusted by 200 global clients and offer innovative software solutions tailored to specific needs and markets",
+    text: "We are trusted by 200+ global clients and offer innovative software solutions tailored to specific needs and markets",
   },
   {
     imageSrc: "/stats2.png",

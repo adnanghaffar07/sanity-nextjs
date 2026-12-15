@@ -33,12 +33,19 @@ export interface TechLogo {
   image: SanityImage | null;
 }
 
+export interface KeyResult {
+  _key: string;
+  value: string | null;
+  label: string | null;
+}
+
 export interface CaseStudy {
   subtitle: string | null;
   blogheading: string | null;
   button: { buttonText?: string; buttonUrl?: string } | null;
   cardimage: SanityImage | null;
   color: string | null;
+  keyResults: KeyResult[] | null;
   projectscopecontent: string | null;
   projectGoalsSection: {
     title: string | null;
@@ -88,7 +95,7 @@ const CARDS_QUERY = `{
 }`;
 
 const CASE_STUDY_QUERY = `*[${CASE_STUDY_FILTER} && slug == $slug] | order(${NEWEST_FIRST})[0]{
-  subtitle, blogheading, button, cardimage, color,
+  subtitle, blogheading, button, cardimage, color, keyResults,
   projectscopecontent, projectGoalsSection, briefdescription, briefitemsarray, primaryimage,
   toolsandtechusedheading,
   "tools": caseStudiesToolsSection.toolsTech[]{ _key, heading, detail, "logos": images[]->{ _id, heading, image } },
@@ -124,6 +131,36 @@ export async function getCaseStudy(slug: string): Promise<CaseStudy | null> {
     return await client.fetch<CaseStudy | null>(CASE_STUDY_QUERY, { slug }, CACHE);
   } catch (error) {
     reportSanityError("Loading case study", error);
+    return null;
+  }
+}
+
+/** A case study as featured next to the inquiry form on a service page. */
+export interface CaseStudyHighlight {
+  slug: string;
+  title: string;
+  description: string | null;
+  image: SanityImage | null;
+  keyResults: KeyResult[] | null;
+  /** Result headings, shown when the case study has no key results. */
+  resultHeadings: string[] | null;
+}
+
+const HIGHLIGHT_QUERY = `*[${CASE_STUDY_FILTER} && slug == $slug] | order(${NEWEST_FIRST})[0]{
+  slug,
+  "title": coalesce(listing.cardTitle, title),
+  "description": listing.cardDescription,
+  "image": coalesce(listing.cardImage, cardimage),
+  keyResults,
+  "resultHeadings": results[defined(heading)].heading
+}`;
+
+/** One case study's card details and results, or null if there is none. */
+export async function getCaseStudyHighlight(slug: string): Promise<CaseStudyHighlight | null> {
+  try {
+    return await client.fetch<CaseStudyHighlight | null>(HIGHLIGHT_QUERY, { slug }, CACHE);
+  } catch (error) {
+    reportSanityError("Loading case study highlight", error);
     return null;
   }
 }

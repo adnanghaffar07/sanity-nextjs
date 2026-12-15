@@ -324,8 +324,8 @@ export default function AppCategoryTabs() {
                                 </svg>
                             </div>
                             <div>
-                                <div className="font-bold text-gray-900">80+</div>
-                                <div className="text-sm text-gray-500">Enterprise Clients</div>
+                                <div className="font-bold text-gray-900">200+</div>
+                                <div className="text-sm text-gray-500">Global Clients</div>
                             </div>
                         </div>
                         
@@ -348,7 +348,7 @@ export default function AppCategoryTabs() {
                                 </svg>
                             </div>
                             <div>
-                                <div className="font-bold text-gray-900">100+</div>
+                                <div className="font-bold text-gray-900">350+</div>
                                 <div className="text-sm text-gray-500">Projects Delivered</div>
                             </div>
                         </div>

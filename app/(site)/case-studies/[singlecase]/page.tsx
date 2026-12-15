@@ -9,6 +9,7 @@ import CaseStudyGoals from "@/components/case-studies/detail/CaseStudyGoals";
 import CaseStudyTools from "@/components/case-studies/detail/CaseStudyTools";
 import CaseStudyFeatures from "@/components/case-studies/detail/CaseStudyFeatures";
 import CaseStudyStory from "@/components/case-studies/detail/CaseStudyStory";
+import CaseStudyKeyResults from "@/components/case-studies/detail/CaseStudyKeyResults";
 
 export const revalidate = 300;
 
@@ -50,6 +51,7 @@ export default async function CaseStudyPage({ params }: Props) {
         />
       )}
       <CaseStudyHero study={study} />
+      <CaseStudyKeyResults results={study.keyResults} color={study.color} />
       {/* The intro and goals only show when the case study has project goals. */}
       {study.projectGoalsSection && (
         <>

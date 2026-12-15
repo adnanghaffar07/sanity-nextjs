@@ -11,9 +11,9 @@ export default function ConsultationCta() {
   });
 
   const stats = [
-    { icon: "/cta-1.png", iconHeight: 96, number: 500, label: "Clients Served", suffix: "+" },
+    { icon: "/cta-1.png", iconHeight: 96, number: 350, label: "Projects Completed", suffix: "+" },
     { icon: "/cta-2.png", iconHeight: 96, number: 7, label: "Years in Business", suffix: "+" },
-    { icon: "/cta-3.png", iconHeight: 96, number: 350, label: "Industries Served", suffix: "+" },
+    { icon: "/cta-3.png", iconHeight: 96, number: 15, label: "Industries Served", suffix: "+" },
     { icon: "/cta-4.png", iconHeight: 100, number: 200, label: "Global Clients", suffix: "+" },
   ];
 

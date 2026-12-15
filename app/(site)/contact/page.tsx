@@ -40,7 +40,7 @@ export default function ContactPage() {
             </div>
             <div className="rounded-3xl bg-slate-900/80 p-6 shadow-xl shadow-slate-950/20 ring-1 ring-[#f7e022]/30">
               <p className="text-sm uppercase tracking-[0.22em] text-[#f7e022]">Happy Clients</p>
-              <p className="mt-3 text-2xl font-semibold text-white">250+ worldwide</p>
+              <p className="mt-3 text-2xl font-semibold text-white">200+ worldwide</p>
             </div>
           </div>
         </div>
