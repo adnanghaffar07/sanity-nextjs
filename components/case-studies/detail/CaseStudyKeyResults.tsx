@@ -7,8 +7,14 @@ const COLUMNS: Record<number, string> = {
   1: "",
   2: "sm:grid-cols-2",
   3: "sm:grid-cols-3",
-  4: "sm:grid-cols-2 lg:grid-cols-4",
+  // Four in a 2×2 grid: four across would squeeze the labels to three or four lines.
+  4: "sm:grid-cols-2",
 };
+
+// Vertical divider before every figure that isn't first in its row.
+const DIVIDER =
+  "sm:[&:not(:nth-child(2n+1))]:border-l sm:[&:not(:nth-child(2n+1))]:border-slate-200 sm:[&:not(:nth-child(2n+1))]:pl-8";
+const DIVIDER_3 = "lg:border-l lg:border-slate-200 lg:pl-8 lg:first:border-l-0 lg:first:pl-0";
 
 // Shorter figures ("4.7★") read best large; longer ones ("Before + after") step down so they fit on one line.
 const figureSize = (value: string) =>
@@ -31,8 +37,8 @@ export default function CaseStudyKeyResults({
     <section aria-labelledby="key-results-heading" className="relative z-10 px-6 pb-4 pt-8 md:px-16 lg:-mt-20 lg:pt-0">
       <div className="mx-auto max-w-6xl overflow-hidden rounded-3xl bg-white shadow-2xl shadow-slate-900/10 ring-1 ring-slate-200">
         <div aria-hidden="true" className="h-1.5" style={{ backgroundColor: accent }} />
-        {/* Title beside up to three figures; above four, so each figure keeps enough width. */}
-        <div className={`grid gap-8 p-7 md:p-10 lg:gap-12 ${items.length < 4 ? "lg:grid-cols-[13rem_1fr]" : ""}`}>
+        {/* Title above the figures, so the figures get the card's full width and labels stay within two lines. */}
+        <div className="grid gap-7 p-7 md:p-10 lg:gap-8">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.18em]" style={{ color: accent }}>
               Project highlights
@@ -46,9 +52,9 @@ export default function CaseStudyKeyResults({
               // The figure shows above its label; dt stays first so screen readers read "label: figure".
               <div
                 key={r._key}
-                className="flex flex-col-reverse justify-end lg:border-l lg:border-slate-200 lg:pl-8 lg:first:border-l-0 lg:first:pl-0"
+                className={`flex flex-col-reverse justify-end ${items.length === 3 ? DIVIDER_3 : DIVIDER}`}
               >
-                <dt className="mt-2 text-base leading-6 text-slate-600">{r.label}</dt>
+                <dt className="mt-2 text-base leading-6 text-slate-600 [text-wrap:balance]">{r.label}</dt>
                 <dd
                   className={`font-bold leading-tight tracking-tight text-[#0B1F33] ${figureSize(r.value!)}`}
                 >
