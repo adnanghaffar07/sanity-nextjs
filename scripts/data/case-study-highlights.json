@@ -1,0 +1,909 @@
+[
+  {
+    "_id": "caseStudy-01b45708-239f-4ae8-9ff8-92733ea07c0d",
+    "slug": "apollo",
+    "title": "Apollo",
+    "keyResults": [
+      {
+        "value": "4 user roles",
+        "label": "parents, athletes, coaches and club admins, each with a flow",
+        "source": "\"Developed distinct flows for each user role—parents, athletes, coaches, and club admins\""
+      },
+      {
+        "value": "iOS + Android",
+        "label": "from one React Native codebase",
+        "source": "tools: Frontend \"React Native\"; Service Type \"Mobile App\""
+      },
+      {
+        "value": "Real-time",
+        "label": "schedules, team chats and events synced with Firebase",
+        "source": "\"Implemented Firebase for real-time data updates across schedules, chats, and event management\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-08f041fa-5d5d-46e7-a948-19eb5967714c",
+    "slug": "tailpay",
+    "title": "Talipay",
+    "keyResults": [
+      {
+        "value": "ACH",
+        "label": "digital vendor payments with configurable early pay fees",
+        "source": "\"Enabled digital ACH payments and configured early pay fees for accelerated vendor payments\""
+      },
+      {
+        "value": "CSV + Excel",
+        "label": "exports, plus Ransack search, an admin panel and user roles",
+        "source": "\"Created an admin panel and user roles, built searching functionality using Ransack, and implemented features for downloading CSV and Excel files\""
+      },
+      {
+        "value": "Ruby on Rails",
+        "label": "payables platform built for logistics companies",
+        "source": "\"a robust and user-friendly interface built on Ruby on Rails\"; tools: \"Ruby on Rails\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-14bb0179-414e-4f2d-9551-9b96e4786116",
+    "slug": "liscio",
+    "title": "Liscio",
+    "keyResults": [
+      {
+        "value": "Web + Mobile",
+        "label": "client portal for accounting firms, with a mobile web view",
+        "source": "\"Liscio is a web and mobile web application\"; Application Type \"Website and Mobile Web View\""
+      },
+      {
+        "value": "RSpec",
+        "label": "and Capybara automated tests on the Rails app",
+        "source": "tools: Automation Testing \"RSpec and Capybara\"; Backend \"Ruby on Rails\""
+      },
+      {
+        "value": "AirTable",
+        "label": "and third-party APIs integrated for business automation",
+        "source": "tools: Business Automation \"AirTable and 3rd Party API Integration\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-20ec096d-55d5-43fc-8934-083cc5a50bbd",
+    "slug": "tracely",
+    "title": "Tracely",
+    "keyResults": [
+      {
+        "value": "iOS + Android",
+        "label": "from one React Native codebase",
+        "source": "Application Type \"Mobile apps(iOS/Android)\"; tools: \"React native\""
+      },
+      {
+        "value": "3 features",
+        "label": "location tracking, chat and newsfeed updates",
+        "source": "\"help people keep track of their family and friends, chat with them or enjoy their newsfeed updates\""
+      },
+      {
+        "value": "MongoDB",
+        "label": "plus Firebase as the app's data layer",
+        "source": "tools: Database \"MongoDB & Firebase\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-39031334-071b-48d6-888f-ce1bca6eb0a4",
+    "slug": "cloudcoin",
+    "title": "CloudCoin",
+    "keyResults": [
+      {
+        "value": "$0",
+        "label": "transaction fees, using RAIDA instead of blockchain",
+        "source": "\"offers faster transactions, no transaction fees\"; \"providing fast, fee-free transactions\""
+      },
+      {
+        "value": "No blockchain",
+        "label": "decentralized asset ownership built on RAIDA technology",
+        "source": "\"designed to provide secure, decentralized ownership of assets without the need for blockchain technology\""
+      },
+      {
+        "value": "Auth0",
+        "label": "authentication on a Vue.js and Laravel web app",
+        "source": "tools: Frontend \"Vue.js\", Backend \"PHP & Laravel\", Security \"Auth0\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-4badfd81-73ec-46dd-a7a7-85cb466baabc",
+    "slug": "brady-legler",
+    "title": "Brady Legler",
+    "keyResults": [
+      {
+        "value": "4 workstreams",
+        "label": "design, development, SEO and commerce",
+        "source": "Scope: \"Design, Dev, SEO, Commerce\""
+      },
+      {
+        "value": "Minutes",
+        "label": "to publish a new piece in Sanity CMS, without code",
+        "source": "\"New pieces can be published in minutes, without code\""
+      },
+      {
+        "value": "Shopping",
+        "label": "listings on Google via a Merchant Center set up from scratch",
+        "source": "\"We built and configured Brady's Google Merchant Center account from scratch... her pieces appear in Google Shopping results\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-4d806493-75d4-4c26-bcd5-51beaf18ab30",
+    "slug": "decisionsondemand",
+    "title": "Decisions on Demand",
+    "keyResults": [
+      {
+        "value": "AppExchange",
+        "label": "Salesforce app for assignment, routing and distribution",
+        "source": "\"As a Salesforce AppExchange app, Decisions on Demand empowers ... teams to manage complex assignment, routing, and distribution logic within Salesforce\""
+      },
+      {
+        "value": "4",
+        "label": "Salesforce technologies used: Apex, LWC, Aura and JavaScript",
+        "source": "\"Leveraged Apex classes/controllers, LWCs, Aura, and JavaScript\""
+      },
+      {
+        "value": "Playwright",
+        "label": "automated tests, plus linting and Apex test hooks",
+        "source": "\"Utilized Playwright for automated testing, along with linting and Apex test hooks\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-503dcfa2-a090-47ec-b219-8edbc65c6324",
+    "slug": "getdandy",
+    "title": "Getdandy",
+    "keyResults": [
+      {
+        "value": "3 builds",
+        "label": "web app, internal tools and a review-management bot",
+        "source": "\"CodeAutomation developed the Web, Internal tools and Bot that manages review of different platform including Google\""
+      },
+      {
+        "value": "Day & night",
+        "label": "Google review bot running automatically",
+        "source": "\"the bot which was running automatically day and night to get the job done\""
+      },
+      {
+        "value": "CI/CD",
+        "label": "set up, with manual and automated testing",
+        "source": "\"implemented the CI/CD, and testing including manual and automation\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "title": "Impakt",
+    "keyResults": [
+      {
+        "value": "4.7★",
+        "label": "App Store rating from 239 reviews (Dec 2026)",
+        "source": "Public App Store listing \"Impakt AI Health Fitness Gym\" (Impakt Inc.), 4.74 average from 239 ratings, checked via the iTunes Search API in December 2026"
+      },
+      {
+        "value": "AltUnity",
+        "label": "automated tests for the Unity mobile game",
+        "source": "tools: \"Automation Testing(ALTUnity)\"; Application Type \"Unity Mobile Game\""
+      },
+      {
+        "value": "Solo + teams",
+        "label": "fitness challenges tracked with computer vision",
+        "source": "\"compete for their fitness goals individually or in teams using computer vision\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-5a4b4827-6d88-45cb-8fa3-e346eb868bc1",
+    "slug": "al-maryah",
+    "title": "Al Maryah Corporate",
+    "keyResults": [
+      {
+        "value": "Salesforce",
+        "label": "CRM integrated with custom workflows for community banks",
+        "source": "\"Integrated Salesforce with custom workflows to streamline data flow, improve lead tracking\""
+      },
+      {
+        "value": "3 test types",
+        "label": "automation, performance and cross-browser",
+        "source": "Service Type \"Testing (Automation, Performance, Cross-browser)\""
+      },
+      {
+        "value": "Responsive",
+        "label": "UI for desktop and mobile, tested on BrowserStack",
+        "source": "\"Ensured Responsive Design for Desktop and Mobile Interfaces\"; \"Utilized BrowserStack to thoroughly test the platform across multiple browsers\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-5b3918e5-a709-4518-b231-4d84e2603b9c",
+    "slug": "zeymo",
+    "title": "Zeymo",
+    "keyResults": [
+      {
+        "value": "4",
+        "label": "modules extended: manufacturing, inventory, logistics, sales",
+        "source": "\"New capabilities across Zeymo's manufacturing, inventory, logistics, and sales modules\""
+      },
+      {
+        "value": "3",
+        "label": "platforms covered by QA: web, iOS and Android",
+        "source": "\"Zeymo runs across browser, iOS, and Android\""
+      },
+      {
+        "value": "5",
+        "label": "user roles tested, from owners to drivers and operators",
+        "source": "\"Role specific dashboards for owners, managers, sales reps, drivers, and floor operators each need separate test coverage\""
+      },
+      {
+        "value": "3 AI features",
+        "label": "demand forecasting, production planning, anomaly detection",
+        "source": "\"Demand forecasting, production planning intelligence, and anomaly detection\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-60e174f4-fcc5-484c-acb2-f84b828a2a6c",
+    "slug": "topt",
+    "title": "TopT",
+    "keyResults": [
+      {
+        "value": "~90%",
+        "label": "of content-sale profits kept by artists",
+        "source": "\"Artists retain ownership and earn approximately 90% of profits from their content sales\""
+      },
+      {
+        "value": "Web3",
+        "label": "platform to tokenize and trade creators' videos",
+        "source": "\"Top T is the Web3 social media platform\"; \"Utilize blockchain to authenticate and tokenize creators' content\""
+      },
+      {
+        "value": "3 categories",
+        "label": "of creator video traded: music, sports and art",
+        "source": "\"trade the music, sports, and art videos online\""
+      },
+      {
+        "value": "Appium",
+        "label": "mobile test automation alongside manual QA",
+        "source": "\"QA manual and automation testing, and Appium testing\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-6c5841ca-0a75-4e62-8bad-f389f285fa09",
+    "slug": "northbin",
+    "title": "NorthBin",
+    "keyResults": [
+      {
+        "value": "Shopify",
+        "label": "store for eco-conscious essentials, themed in Liquid",
+        "source": "tools: E-Commerce \"Shopify\", Frontend \"CSS Liquid\""
+      },
+      {
+        "value": "Dropshipping",
+        "label": "automated through third-party integrations",
+        "source": "\"Enable seamless dropshipping through automation tools\"; card \"Dropshiping Automation\""
+      },
+      {
+        "value": "Responsive",
+        "label": "layouts for diverse screen sizes",
+        "source": "\"CSS Liquid layouts ... delivered adaptable designs for diverse screen sizes\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-6d7bd9a8-bcea-49cb-9a63-8ec712928cdf",
+    "slug": "funnelbeam",
+    "title": "FunnelBeam",
+    "keyResults": [
+      {
+        "value": "3 features",
+        "label": "data enrichment, workflow automation and AI prospecting",
+        "source": "\"Its key features include data enrichment, workflow automation, and AI-driven prospecting\""
+      },
+      {
+        "value": "2 AI tools",
+        "label": "lead scoring and predictive analytics",
+        "source": "\"Developed and integrated AI-driven tools for lead scoring and predictive analytics\""
+      },
+      {
+        "value": "Real-time",
+        "label": "data processing and analytics",
+        "source": "\"ensuring real-time data processing and analytics without delays\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-6eb64751-a632-494b-ade4-b4845ba6cafe",
+    "slug": "webremarks",
+    "title": "Webremarks",
+    "keyResults": [
+      {
+        "value": "3",
+        "label": "ways to share annotated screenshots: Jira, Slack, email",
+        "source": "\"share your annotated screenshots seamlessly in issues on Jira, messages to coworkers on Slack, and in emails\""
+      },
+      {
+        "value": "macOS",
+        "label": "desktop app built with Flutter",
+        "source": "tools: Mac Development \"Flutter\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-711b45f6-5cee-4226-8d40-4920783db041",
+    "slug": "ghl-automation",
+    "title": "GHL Automation",
+    "keyResults": [
+      {
+        "value": "Thousands",
+        "label": "of leads nurtured daily by batch email campaigns",
+        "source": "\"Designed batch-based automated email campaigns to nurture thousands of leads daily\""
+      },
+      {
+        "value": "4 workflows",
+        "label": "confirmations, reminders, follow-ups and nurture",
+        "source": "\"appointment confirmations, reminders, post-appointment follow-ups, and long-term nurture campaigns\""
+      },
+      {
+        "value": "Zoom",
+        "label": "integration for meeting scheduling and link delivery",
+        "source": "tools: Zoom Integration \"Virtual Meeting Scheduling, Automatic Link Delivery\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-737001fd-4852-4851-9f9d-01eec332b5e0",
+    "slug": "heyou",
+    "title": "Heyou",
+    "keyResults": [
+      {
+        "value": "4.7★",
+        "label": "Chrome Web Store rating from launch",
+        "source": "\"The extension launched with a 4.7 star rating\""
+      },
+      {
+        "value": "0",
+        "label": "revision requests from Google at store review",
+        "source": "\"We went from zero to a 4.7 star rating on the Web Store without a single revision request from Google\""
+      },
+      {
+        "value": "MV3",
+        "label": "Chrome extension built from scratch on Manifest V3",
+        "source": "\"We built the extension from scratch on MV3\""
+      },
+      {
+        "value": "3 post types",
+        "label": "auto-engaged: company posts, profiles and promoted posts",
+        "source": "\"auto-engagement across company posts, personal profiles, and promoted LinkedIn content\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-74a9024d-c6c4-4eef-941b-2fbac438734d",
+    "slug": "sourcehere",
+    "title": "Sourcehere",
+    "keyResults": [
+      {
+        "value": "Thousands",
+        "label": "of companies networking, buying and selling",
+        "source": "\"enabling thousands of companies to conduct business efficiently\""
+      },
+      {
+        "value": "Joomla",
+        "label": "CMS integrated with third-party plugins",
+        "source": "\"developing the CMS using Joomla, integrating third-party plugins\""
+      },
+      {
+        "value": "Manual + Auto",
+        "label": "testing, plus release management and Jira bug reports",
+        "source": "\"performing rigorous manual and automation testing ... release management and reporting bugs using Jira\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-802c89c4-5327-4087-9332-c242d2315f06",
+    "slug": "vested-finance",
+    "title": "Vested Finance",
+    "keyResults": [
+      {
+        "value": "3 platforms",
+        "label": "built: web, iOS and Android",
+        "source": "\"CodeAutomation developed the Web, iOS and Adnroid application\""
+      },
+      {
+        "value": "CI/CD",
+        "label": "pipelines plus automated unit tests",
+        "source": "\"Implementing the CI/CD pipelines, process using Jira and automation for Unit Tests\""
+      },
+      {
+        "value": "Appium",
+        "label": "mobile test automation plus manual end-to-end tests",
+        "source": "tools: Automation \"Appium\"; \"end to end testing including manual and automation\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-845aae3d-fb69-4beb-aab6-fdd931c0a183",
+    "slug": "gohighlevel-email-newsletter-outreach",
+    "title": "GoHighLevel Email Automation",
+    "keyResults": [
+      {
+        "value": "70%",
+        "label": "less manual campaign work",
+        "source": "\"Automating workflows and sequences reduced manual effort by 70%\""
+      },
+      {
+        "value": "25%",
+        "label": "higher email open rates",
+        "source": "\"we achieved a 25% improvement in open rates\""
+      },
+      {
+        "value": "18%",
+        "label": "higher click-through rates",
+        "source": "\"click-through rates improved by 18%\""
+      },
+      {
+        "value": "1,000+",
+        "label": "subscribers engaged",
+        "source": "\"We successfully reached and engaged over 1,000 subscribers\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-8859ba31-f586-4803-b194-1a73a61abc63",
+    "slug": "innroad",
+    "title": "innRoad",
+    "keyResults": [
+      {
+        "value": "Playwright",
+        "label": "QA test automation, with test cases in TestRail",
+        "source": "tools: QA Testing \"Playwright\"; Project Management \"Jira & TestRail\""
+      },
+      {
+        "value": "C# + Angular",
+        "label": "stack of the hotel management SaaS",
+        "source": "tools: Frontend \"Angular & NestJS\", Backend \"C Sharp\""
+      },
+      {
+        "value": "Rate sync",
+        "label": "room availability and rates across booking platforms",
+        "source": "goal: \"Synchronize room availability and rates across multiple booking platforms\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-8a6cc0b8-0fc0-41dd-a48d-9165f9e8f731",
+    "slug": "house-arrest",
+    "title": "House Arrest",
+    "keyResults": [
+      {
+        "value": "2",
+        "label": "apps, client and agent, for iOS and Android",
+        "source": "features: \"House Arrest Client App\" and \"House Arrest Agent App\"; brief: \"client and admin applications\""
+      },
+      {
+        "value": "iOS + Android",
+        "label": "from one Flutter codebase",
+        "source": "tools: Frontend \"Flutter with Dart\"; Application Type \"Mobile Apps (iOS/Android)\""
+      },
+      {
+        "value": "Real-time",
+        "label": "check-in requests and location tracking",
+        "source": "\"real-time Check-in requests and Location tracking\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-91bcc901-19c2-4c7d-b604-5ae2eca285ab",
+    "slug": "traveend",
+    "title": "Traveend",
+    "keyResults": [
+      {
+        "value": "iOS + Android",
+        "label": "from one Flutter codebase",
+        "source": "\"Utilized Flutter for building a cross-platform mobile application ... on both iOS and Android device\""
+      },
+      {
+        "value": "Firebase",
+        "label": "real-time sync, authentication and cloud storage",
+        "source": "\"Integrated Firebase for real-time database management, authentication, and cloud storage\""
+      },
+      {
+        "value": "Python",
+        "label": "backend for data processing and business logic",
+        "source": "\"Leveraged Python for backend development to handle complex data processing and business logic\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-98991309-6249-4162-b707-4c1134262526",
+    "slug": "g3ms",
+    "title": "G3MS",
+    "keyResults": [
+      {
+        "value": "5,000+",
+        "label": "video lessons delivered through the app",
+        "source": "\"Offering over 5,000 bite-sized video lessons aligned with state standards\""
+      },
+      {
+        "value": "iOS + Android",
+        "label": "apps with one consistent experience for students",
+        "source": "\"Achieved a seamless user experience across both iOS and Android devices\""
+      },
+      {
+        "value": "K-12",
+        "label": "students, with lessons aligned to state standards",
+        "source": "\"designed specifically for K-12 students\"; \"aligned with state standards and instructional calendars\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "title": "Ambient",
+    "keyResults": [
+      {
+        "value": "24/7",
+        "label": "AI and computer-vision threat monitoring",
+        "source": "\"the platform monitors for hundreds of threats 24/7\""
+      },
+      {
+        "value": "Hundreds",
+        "label": "of threat types detected, e.g. perimeter breaches",
+        "source": "\"monitors for hundreds of threats 24/7, including unauthorized entries and perimeter breaches\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-a3cdf9bb-0592-483a-9189-1ecca4673e78",
+    "slug": "qorusdocs",
+    "title": "QorusDocs",
+    "keyResults": [
+      {
+        "value": "3 integrations",
+        "label": "Microsoft Office, CRM and sales enablement systems",
+        "source": "\"Successfully integrated QorusDocs with Microsoft Office, CRM, and sales enablement systems\""
+      },
+      {
+        "value": "SharePoint",
+        "label": "integration for document management and collaboration",
+        "source": "\"Developing and maintaining robust integration with SharePoint for document management and collaboration\""
+      },
+      {
+        "value": "CI/CD",
+        "label": "with Selenium tests in C# run through Jenkins",
+        "source": "\"testing with Selenium WebDriver, C#, and Jenkins\"; \"The implementation of CI/CD pipelines reduced deployment times\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-a5c2ffea-c388-4d43-b2dc-dcee1e9f9b63",
+    "slug": "automated-lead-workflow-ghl",
+    "title": "Automated Lead Workflow in GHL",
+    "keyResults": [
+      {
+        "value": "100%",
+        "label": "of form submissions captured, tagged and tracked",
+        "source": "\"100% of form submissions were automatically captured, tagged, and tracked\""
+      },
+      {
+        "value": "5 steps",
+        "label": "form, validation, pipeline, nurture, sales handoff",
+        "source": "\"form submission → contact validation → pipeline assignment → multi-step nurture sequence → sales handoff\""
+      },
+      {
+        "value": "4 email types",
+        "label": "welcome, value, case study and booking prompt",
+        "source": "\"a Welcome Email immediately after submission, followed by Value Emails, Case Studies, and Booking Prompts\""
+      },
+      {
+        "value": "30 days",
+        "label": "before cold leads get an automated re-engagement email",
+        "source": "\"After 30 days, they received a personalized re-engagement email\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-aff382ff-699d-42d4-a645-7bd2cb111bc6",
+    "slug": "elviajero",
+    "title": "EL VIAJERO",
+    "keyResults": [
+      {
+        "value": "Stripe",
+        "label": "secure booking payments",
+        "source": "\"Stripe was integrated to handle booking payments securely\""
+      },
+      {
+        "value": "Mapbox",
+        "label": "interactive maps with routes and points of interest",
+        "source": "\"Leveraging Mapbox, we created visually engaging and interactive maps that highlighted attractions, suggested routes\""
+      },
+      {
+        "value": "Sanity CMS",
+        "label": "for travel guides, itineraries and business profiles",
+        "source": "\"manage and update travel guides, itineraries, and local business profiles with ease\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-b2eaf9be-361c-4121-ba00-29c3258382e9",
+    "slug": "virusgeeks",
+    "title": "VirusGeeks",
+    "keyResults": [
+      {
+        "value": "HIPAA",
+        "label": "and HL7 compliant handling of patient data",
+        "source": "\"Security protocols were embedded to comply with HIPAA and HL7 standards\""
+      },
+      {
+        "value": "iOS + Android",
+        "label": "Health Pass app built in Flutter",
+        "source": "\"The mobile Health Pass app (iOS/Android)\"; \"developed using Flutter\""
+      },
+      {
+        "value": "3 systems",
+        "label": "integrated: LIMS, EHR and billing",
+        "source": "\"integrates seamlessly with LIMS, EHR, and billing systems\""
+      },
+      {
+        "value": "QR pass",
+        "label": "verifiable Health Pass for schools, employers and travel",
+        "source": "\"generate a verifiable QR-based Health Pass to share with schools, employers, or travel authorities\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-b7313a15-557e-4db2-bddb-c0d0e7a40d3a",
+    "slug": "rubix",
+    "title": "Rubix",
+    "keyResults": [
+      {
+        "value": "30%",
+        "label": "faster deliveries to clients",
+        "source": "\"The new supply chain solutions reduced delivery times by 30%\""
+      },
+      {
+        "value": "15%",
+        "label": "increase in digital sales",
+        "source": "\"Rubix saw a 15% increase in digital sales\""
+      },
+      {
+        "value": "25%",
+        "label": "higher online customer satisfaction",
+        "source": "\"increased online customer satisfaction by 25%\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-b9ac2f29-57d8-426c-bee0-46f0661f02a5",
+    "slug": "bubblehouse",
+    "title": "Bubblehouse",
+    "keyResults": [
+      {
+        "value": "Shopify",
+        "label": "loyalty solution integrated into the store platform",
+        "source": "\"seamlessly integrated into a Shopify platform\""
+      },
+      {
+        "value": "3 levers",
+        "label": "loyalty through tiers, collectibles and referrals",
+        "source": "card: \"drive the loyalty ... through tiers, collectibles, referrals, etc.\""
+      },
+      {
+        "value": "Zephyr",
+        "label": "test management for manual and automated QA",
+        "source": "tools: Test Management \"Zephyr\"; \"both manual and automated testing were incorporated\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-bc20ffb8-eb38-41da-85b7-5d80bee4b57b",
+    "slug": "occ",
+    "title": "OCC",
+    "keyResults": [
+      {
+        "value": "Encrypted",
+        "label": "Rails credentials replace plain-text secrets",
+        "source": "\"Migrated from plain text storage to encrypted credentials using Rails credentials\""
+      },
+      {
+        "value": "Rails upgrade",
+        "label": "app and all dependencies moved to latest versions",
+        "source": "\"Conducted a thorough upgrade of the Rails application, updating all associated dependencies to their latest versions\""
+      },
+      {
+        "value": "10,000s",
+        "label": "of contractors use the platform",
+        "source": "\"OCC empowers tens of thousands of contractors\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-c105e1c7-2674-4940-ab12-cd733e6a44e9",
+    "slug": "publicinput",
+    "title": "PublicInput",
+    "keyResults": [
+      {
+        "value": "Playwright",
+        "label": "browser test automation for the web platform",
+        "source": "tools: Automation Testing \"Playwright\"; features \"Tested By CodeAutomation\""
+      },
+      {
+        "value": "CI/CD",
+        "label": "with Azure Pipelines",
+        "source": "tools: Integration \"Azure Pipelines\"; approach: \"continuous integration/continuous delivery (CI/CD)\""
+      },
+      {
+        "value": "3 tools",
+        "label": "for public input: surveys, polls and feedback forms",
+        "source": "\"users can create customized surveys, polls, and feedback forms\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-c3d10cb2-28b2-40e9-a56c-88e646e6b48f",
+    "slug": "abacus",
+    "title": "Abacus",
+    "keyResults": [
+      {
+        "value": "CI/CD",
+        "label": "automated tests on every commit with Jenkins",
+        "source": "\"Integrated these frameworks with Jenkins, enabling automated test executions with every code commit\""
+      },
+      {
+        "value": "5",
+        "label": "manual test targets: Chrome, Safari, Firefox, iOS, Android",
+        "source": "tools: Manual Testing \"Chrome, Safari, Firefox, iOS/Android and Browserstack\""
+      },
+      {
+        "value": "3",
+        "label": "ML frameworks: TensorFlow, PyTorch and Keras",
+        "source": "tools: ML and DL Framework \"TensorFlow, PyTorch, Keras\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-caaf1d71-7528-44b8-b8d8-035748577264",
+    "slug": "outreach",
+    "title": "Outreach",
+    "keyResults": [
+      {
+        "value": "3 platforms",
+        "label": "connected: Make.com, Twilio and Google API",
+        "source": "\"Leveraged Make.com, Twilio, and Google API to create a robust and interconnected automation system\""
+      },
+      {
+        "value": "Human → agent",
+        "label": "answered calls routed live, voicemail left otherwise",
+        "source": "\"If a human answers, the call is seamlessly connected to an agent; otherwise, a voicemail is left\""
+      },
+      {
+        "value": "Google Sheets",
+        "label": "store the lead data that drives each call",
+        "source": "\"Utilized Google Sheets and APIs to gather and store lead data\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-dff52dd4-ead1-4ce3-9ac5-b19ec1f10808",
+    "slug": "yakka",
+    "title": "Yakka",
+    "keyResults": [
+      {
+        "value": "3 steps",
+        "label": "to start: set up a profile, get verified, create hashtags",
+        "source": "\"Simply set up your profile, get verified, and create your own hashtags\""
+      },
+      {
+        "value": "Google Maps",
+        "label": "customized with interactive, dynamic tooltips",
+        "source": "\"customizing Google Maps ... modifying the tooltips to provide more interactive and dynamic information\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-e1bf69e5-a614-4c65-a214-85615d644582",
+    "slug": "closinglock",
+    "title": "Closinglock",
+    "keyResults": [
+      {
+        "value": "4 features",
+        "label": "secure fund transfers, document sharing, messaging, CRM",
+        "source": "\"ensures secure fund transfers, safe document sharing, real-time messaging, and CRM-driven engagement\""
+      },
+      {
+        "value": "Cross-device",
+        "label": "access for agents, professionals and their clients",
+        "source": "\"all optimized for both desktop and mobile users\""
+      },
+      {
+        "value": "CI/CD",
+        "label": "pipelines with automated and manual testing",
+        "source": "\"Implemented continuous integration and deployment pipelines\"; \"a blend of automated and manual testing\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "title": "LetsGo Digital - Letshego",
+    "keyResults": [
+      {
+        "value": "Web + Mobile",
+        "label": "apps for Letshego's digital financial services",
+        "source": "Application Type \"Web and Mobile apps\""
+      },
+      {
+        "value": "5 services",
+        "label": "payments, transfers, loans, buying/selling and savings",
+        "source": "\"make payments, make transactions from anywhere in the world, borrow funds, buy or sell, and make savings\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "title": "Unova",
+    "keyResults": [
+      {
+        "value": "Web3",
+        "label": "blockchain with its own smart contracts and dApps",
+        "source": "\"built on Web3, leveraging its own blockchain, smart contracts, dApps, and powered by UON\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-eb45f953-a07f-44a3-a411-d376acb6756c",
+    "slug": "hedgepie",
+    "title": "HedgePie",
+    "keyResults": [
+      {
+        "value": "40%",
+        "label": "more new user sign-ups",
+        "source": "\"with a 40% increase in new user sign-ups\""
+      },
+      {
+        "value": "30%",
+        "label": "more user engagement",
+        "source": "\"led to a 30% increase in user engagement and activity on the platform\""
+      },
+      {
+        "value": "Plaid + AWS",
+        "label": "for financial data aggregation and secure infrastructure",
+        "source": "\"leveraging AWS for infrastructure and Plaid for financial data aggregation\""
+      },
+      {
+        "value": "Real-time",
+        "label": "portfolio tracking in personalized dashboards",
+        "source": "\"personalized dashboards allow users to track their portfolios in real-time\""
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy-f15d8f62-bd4a-40cc-9332-3f0636ce0835",
+    "slug": "grout-cleaning",
+    "title": "Grout Cleaning",
+    "keyResults": [
+      {
+        "value": "Local SEO",
+        "label": "keyword-rich service pages for local search",
+        "source": "\"Implemented a structured content layout with keyword-rich service pages\"; \"ranks high for local searches\""
+      },
+      {
+        "value": "Before + after",
+        "label": "gallery showing cleaning results",
+        "source": "\"Integrated a dedicated gallery to display cleaning results\""
+      },
+      {
+        "value": "Sanity CMS",
+        "label": "for editing services, FAQs and customer reviews",
+        "source": "\"Leveraged Sanity CMS for easy updates on services, FAQs, and customer reviews\""
+      }
+    ]
+  }
+]

@@ -31,21 +31,28 @@ function PointList({ points }: { points: Points }) {
 }
 
 // Challenges, approach, results and conclusion cards on the accent colour.
+// A card with no content is left out.
 export default function CaseStudyStory({ study }: { study: CaseStudy }) {
+  const cards = [
+    { heading: study.challengesfacedheading, points: study.chanllangesfaced },
+    { heading: study.ourapproachheading, points: study.ourapproach },
+    { heading: study.resultsheading, points: study.results },
+  ].filter((card) => card.points?.length);
+  const conclusion = study.conclusion?.trim();
+  if (cards.length === 0 && !conclusion) return null;
+
   return (
     <section className="py-6 md:py-16 px-6 md:px-16" style={{ backgroundColor: accentTint(study.color, "#05BD4B") }}>
-      <StoryCard heading={study.challengesfacedheading} first>
-        <PointList points={study.chanllangesfaced} />
-      </StoryCard>
-      <StoryCard heading={study.ourapproachheading}>
-        <PointList points={study.ourapproach} />
-      </StoryCard>
-      <StoryCard heading={study.resultsheading}>
-        <PointList points={study.results} />
-      </StoryCard>
-      <StoryCard heading={study.conclusionheading}>
-        <p className="text-lg font-light leading-8">{study.conclusion}</p>
-      </StoryCard>
+      {cards.map((card, index) => (
+        <StoryCard key={card.heading ?? index} heading={card.heading} first={index === 0}>
+          <PointList points={card.points} />
+        </StoryCard>
+      ))}
+      {conclusion && (
+        <StoryCard heading={study.conclusionheading} first={cards.length === 0}>
+          <p className="text-lg font-light leading-8">{conclusion}</p>
+        </StoryCard>
+      )}
     </section>
   );
 }

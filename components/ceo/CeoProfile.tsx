@@ -84,8 +84,8 @@ export default function CeoProfile() {
                                 <div className="text-sm text-gray-600">Years Experience</div>
                             </div>
                             <div className="text-center">
-                                <div className="text-2xl font-bold text-blue-600">50+</div>
-                                <div className="text-sm text-gray-600">Projects</div>
+                                <div className="text-2xl font-bold text-blue-600">350+</div>
+                                <div className="text-sm text-gray-600">Projects Delivered</div>
                             </div>
                             <div className="text-center">
                                 <div className="text-2xl font-bold text-blue-600">20+</div>

@@ -1,0 +1,1561 @@
+[
+  {
+    "_id": "caseStudy-01b45708-239f-4ae8-9ff8-92733ea07c0d",
+    "slug": "apollo",
+    "op": "setItemField",
+    "path": "features",
+    "key": "64cf910b5805",
+    "field": "heading",
+    "old": "G3MS Mobile App Features",
+    "new": "Apollo App Features",
+    "why": "Heading copied from G3MS; uses the case study's own name (description \"Apollo App Features\")"
+  },
+  {
+    "_id": "caseStudy-08f041fa-5d5d-46e7-a948-19eb5967714c",
+    "slug": "tailpay",
+    "op": "set",
+    "path": "title",
+    "old": "Talipay",
+    "new": "TaliPay",
+    "why": "Name spelled \"TaliPay\" in the body; slug unchanged"
+  },
+  {
+    "_id": "caseStudy-08f041fa-5d5d-46e7-a948-19eb5967714c",
+    "slug": "tailpay",
+    "op": "set",
+    "path": "subtitle",
+    "old": "Talipay",
+    "new": "TaliPay",
+    "why": "Name spelled \"TaliPay\" in the body"
+  },
+  {
+    "_id": "caseStudy-08f041fa-5d5d-46e7-a948-19eb5967714c",
+    "slug": "tailpay",
+    "op": "set",
+    "path": "projectscopecontent",
+    "old": "Talipay is a cloud-based SaaS platform that streamlines payables management for the logistics industry by integrating supply chain financing and payment channels with TMS. It automates payments, offers financing options, and simplifies invoicing and reconciliation.",
+    "new": "TaliPay is a cloud-based SaaS platform that streamlines payables management for the logistics industry by integrating supply chain financing and payment channels with TMS. It automates payments, offers financing options, and simplifies invoicing and reconciliation.",
+    "why": "Name spelling"
+  },
+  {
+    "_id": "caseStudy-08f041fa-5d5d-46e7-a948-19eb5967714c",
+    "slug": "tailpay",
+    "op": "setItemField",
+    "path": "features",
+    "key": "64cf910b5805",
+    "field": "description",
+    "old": "Talipay Web Features  -  Developed By CodeAutomation",
+    "new": "TaliPay Web Features  -  Developed By CodeAutomation",
+    "why": "Name spelling"
+  },
+  {
+    "_id": "caseStudy-14bb0179-414e-4f2d-9551-9b96e4786116",
+    "slug": "liscio",
+    "op": "setItemField",
+    "path": "chanllangesfaced",
+    "key": "b13eeb4eba4e",
+    "field": "heading",
+    "old": "Overcoming Challenges in Customizing Google Maps for Yakka App",
+    "new": "Secure, Compliant Client Communication",
+    "why": "Challenge was Yakka's Google Maps text; replacement based on brief \"secure client communication and document management platform tailored specifically for accounting firms ... ensures regulatory compliance\""
+  },
+  {
+    "_id": "caseStudy-14bb0179-414e-4f2d-9551-9b96e4786116",
+    "slug": "liscio",
+    "op": "setItemField",
+    "path": "chanllangesfaced",
+    "key": "b13eeb4eba4e",
+    "field": "description",
+    "old": "During the development of the Yakka app, we encountered several challenges, particularly while customizing Google Maps. One major issue was modifying the tooltips to provide more interactive and dynamic information based on user interactions. Ensuring the tooltips were both visually appealing and functionally robust required extensive testing and tweaking. Additionally, adjusting the map views to fit our specific requirements posed significant difficulties, as it involved balancing performance optimization with the need for detailed, real-time data display.",
+    "new": "Accounting firms needed one secure place to communicate with clients, share documents and stay compliant with regulations.",
+    "why": "Replaces Yakka text; based on the same brief sentence"
+  },
+  {
+    "_id": "caseStudy-14bb0179-414e-4f2d-9551-9b96e4786116",
+    "slug": "liscio",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "06b33a392892",
+    "old": "As a company, our approach to React Native development is centered around delivering top-notch mobile applications that meet our clients' needs and exceed industry standards. We begin by deeply understanding our clients' requirements, goals, and target audience, ensuring alignment with their vision.",
+    "why": "Generic React Native text; Liscio is a website and mobile web view built with ReactJS and Rails (tools/Application Type)"
+  },
+  {
+    "_id": "caseStudy-14bb0179-414e-4f2d-9551-9b96e4786116",
+    "slug": "liscio",
+    "op": "setItemField",
+    "path": "ourapproach",
+    "key": "a257c6b1d25b",
+    "field": "description",
+    "old": "The automated scripts were then designed to do the repetitious and the time consuming tests thus the shorter testing cycle helped other facets of the development process. Selenium Webdriver, and JUnit were used for this.",
+    "new": "The automated scripts were then designed to do the repetitious and the time consuming tests thus the shorter testing cycle helped other facets of the development process. RSpec and Capybara were used for this.",
+    "why": "Named tools conflicted with Liscio's tools list \"Automation Testing: RSpec and Capybara\""
+  },
+  {
+    "_id": "caseStudy-14bb0179-414e-4f2d-9551-9b96e4786116",
+    "slug": "liscio",
+    "op": "setItemField",
+    "path": "results",
+    "key": "a651c4455fde",
+    "field": "heading",
+    "old": "Reliable Functionality",
+    "new": "Developed, Tested and Automated",
+    "why": "Result described \"loyalty features\" (Bubblehouse); replacement based on brief \"Developed, tested, and automated by CodeAutomation\" and tools"
+  },
+  {
+    "_id": "caseStudy-14bb0179-414e-4f2d-9551-9b96e4786116",
+    "slug": "liscio",
+    "op": "setItemField",
+    "path": "results",
+    "key": "a651c4455fde",
+    "field": "description",
+    "old": "Effective interviewing process, where both manual and automated testing were incorporated, created reliable loyalty features that did not lead to any problems with errors or issues.",
+    "new": "CodeAutomation developed, tested and automated Liscio's web and mobile web platform, using RSpec and Capybara for automated testing.",
+    "why": "Replaces loyalty text; based on brief and tools \"RSpec and Capybara\""
+  },
+  {
+    "_id": "caseStudy-14bb0179-414e-4f2d-9551-9b96e4786116",
+    "slug": "liscio",
+    "op": "removeItem",
+    "path": "results",
+    "key": "d8db41063669",
+    "old": "Vested Finance started undoubtedly as a loyalty solution which subsequently resulted in increased customer loyalty and improved customer lifetime value for businesses.",
+    "why": "Result is about Vested Finance / loyalty, not Liscio"
+  },
+  {
+    "_id": "caseStudy-14bb0179-414e-4f2d-9551-9b96e4786116",
+    "slug": "liscio",
+    "op": "set",
+    "path": "conclusion",
+    "old": "The combination of Flutter, Python, and Firebase proved to be an effective technology stack for developing Traveend. This approach enabled the creation of a powerful, user-friendly review management app that meets the needs of travelers. Despite the challenges, the strategic use of these technologies resulted in a high-quality product that offers valuable insights and enhances the dining experiences of its users.",
+    "new": "Liscio gives accounting firms a secure platform for client communication and document management on web and mobile web. Developed, tested and automated by CodeAutomation, it streamlines communication, makes document sharing efficient and supports regulatory compliance.",
+    "why": "Conclusion was Traveend's (Flutter, Python, Firebase); replacement based on scope and brief \"streamlines communication, facilitates efficient document sharing, and ensures regulatory compliance ... Developed, tested, and automated by CodeAutomation\""
+  },
+  {
+    "_id": "caseStudy-20ec096d-55d5-43fc-8934-083cc5a50bbd",
+    "slug": "tracely",
+    "op": "setItemField",
+    "path": "goals",
+    "key": "adb5475bd9bb",
+    "field": "description",
+    "old": "Enhance real-time AI-powered tracing for optimized system performance and debugging",
+    "new": "Help people keep track of their family and friends with location tracking.",
+    "why": "Goals described AI system tracing/debugging (another product); rewritten from scope \"keep track of their family and friends, chat with them or enjoy their newsfeed updates\""
+  },
+  {
+    "_id": "caseStudy-20ec096d-55d5-43fc-8934-083cc5a50bbd",
+    "slug": "tracely",
+    "op": "setItemField",
+    "path": "goals",
+    "key": "2672349a1b24",
+    "field": "description",
+    "old": "Streamline error detection and resolution to minimize downtime and maintenance efforts",
+    "new": "Let users chat with the family and friends they track.",
+    "why": "Goals described AI system tracing/debugging (another product); rewritten from scope \"keep track of their family and friends, chat with them or enjoy their newsfeed updates\""
+  },
+  {
+    "_id": "caseStudy-20ec096d-55d5-43fc-8934-083cc5a50bbd",
+    "slug": "tracely",
+    "op": "setItemField",
+    "path": "goals",
+    "key": "9b6c923bb182",
+    "field": "description",
+    "old": "Provide intuitive, visual insights into system behavior for better decision-making",
+    "new": "Keep users connected through newsfeed updates.",
+    "why": "Goals described AI system tracing/debugging (another product); rewritten from scope \"keep track of their family and friends, chat with them or enjoy their newsfeed updates\""
+  },
+  {
+    "_id": "caseStudy-20ec096d-55d5-43fc-8934-083cc5a50bbd",
+    "slug": "tracely",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "928db76ff0c2",
+    "old": "Multiple aspects of the system implementing diversity in general, as well as collectibles, and referrals were considered as potential problems. There were test drives that revealed some problems which were then ironed out before the solution went live.",
+    "why": "\"collectibles, and referrals\" line copied from Bubblehouse"
+  },
+  {
+    "_id": "caseStudy-20ec096d-55d5-43fc-8934-083cc5a50bbd",
+    "slug": "tracely",
+    "op": "setItemField",
+    "path": "results",
+    "key": "c342c446bcc8",
+    "field": "heading",
+    "old": "Reliable Functionality",
+    "new": "Developed and Tested",
+    "why": "Loyalty text (Bubblehouse); replacement based on features \"Developed and Tested By CodeAutomation\", scope and tools"
+  },
+  {
+    "_id": "caseStudy-20ec096d-55d5-43fc-8934-083cc5a50bbd",
+    "slug": "tracely",
+    "op": "setItemField",
+    "path": "results",
+    "key": "c342c446bcc8",
+    "field": "description",
+    "old": "Effective interviewing process, where both manual and automated testing were incorporated, created reliable loyalty features that did not lead to any problems with errors or issues.",
+    "new": "CodeAutomation developed and tested Tracely's location tracking, chat and newsfeed features for iOS and Android, managing testing in Trello.",
+    "why": "Based on scope, Application Type \"Mobile apps(iOS/Android)\", tools \"Test Management: Trello\""
+  },
+  {
+    "_id": "caseStudy-20ec096d-55d5-43fc-8934-083cc5a50bbd",
+    "slug": "tracely",
+    "op": "removeItem",
+    "path": "results",
+    "key": "cc6485bbcb62",
+    "old": "Tracely started undoubtedly as a loyalty solution which subsequently resulted in increased customer loyalty and improved customer lifetime value for businesses.",
+    "why": "Bubblehouse \"loyalty solution\" text, not this client"
+  },
+  {
+    "_id": "caseStudy-20ec096d-55d5-43fc-8934-083cc5a50bbd",
+    "slug": "tracely",
+    "op": "set",
+    "path": "conclusion",
+    "old": "The Tracely project showcased the successful collaboration between our development and QA teams in delivering a loyalty solution. The seamless integration, comprehensive testing, and effective release management contributed to the project's success, resulting in increased loyalty and lifetime value for Tracely clients. The utilization of tools like Trello played a crucial role in managing and streamlining the testing process.",
+    "new": "The Tracely project showcased the successful collaboration between our development and QA teams in delivering a location tracking app for iOS and Android. Comprehensive testing and effective release management contributed to the project's success. The utilization of tools like Trello played a crucial role in managing and streamlining the testing process.",
+    "why": "Removed \"loyalty solution\" / \"loyalty and lifetime value\" (Bubblehouse); kept remaining original wording; \"location tracking app for iOS and Android\" from scope and Application Type"
+  },
+  {
+    "_id": "caseStudy-39031334-071b-48d6-888f-ce1bca6eb0a4",
+    "slug": "cloudcoin",
+    "op": "setItemField",
+    "path": "features",
+    "key": "64cf910b5805",
+    "field": "heading",
+    "old": "G3MS Mobile App Features",
+    "new": "CloudCoin Web App Features",
+    "why": "Heading copied from G3MS; matches description \"CloudCoin Web App Features\""
+  },
+  {
+    "_id": "caseStudy-4badfd81-73ec-46dd-a7a7-85cb466baabc",
+    "slug": "brady-legler",
+    "op": "set",
+    "path": "conclusion",
+    "old": "The new bradylegler.com is not a better version of the old site. It is a different thing entirely a digital space that holds the work the way the work deserves to be held. Brady can update it herself, buyers can find it on Google, and first-time visitors understand who Brady is within seconds of arrival. That is what we came to build.  Building something for a brand with this much intention behind it demands the same in return. That is the standard we hold ourselves to.The new bradylegler.com is not a better version of the old site. It is a different thing entirely a digital space that holds the work the way the work deserves to be held. Brady can update it herself, buyers can find it on Google, and first-time visitors understand who Brady is within seconds of arrival. That is what we came to build.  Building something for a brand with this much intention behind it demands the same in return. That is the standard we hold ourselves to.",
+    "new": "The new bradylegler.com is not a better version of the old site. It is a different thing entirely a digital space that holds the work the way the work deserves to be held. Brady can update it herself, buyers can find it on Google, and first-time visitors understand who Brady is within seconds of arrival. That is what we came to build.  Building something for a brand with this much intention behind it demands the same in return. That is the standard we hold ourselves to.",
+    "why": "Conclusion was pasted twice; kept one copy"
+  },
+  {
+    "_id": "caseStudy-4d806493-75d4-4c26-bcd5-51beaf18ab30",
+    "slug": "decisionsondemand",
+    "op": "setItemField",
+    "path": "ourapproach",
+    "key": "42083a9e5930",
+    "field": "description",
+    "old": "Enhanced the accessibility and speed of web components to improve user experience, using advanced development techniques and thorough testing.Leveraged Apex classes/controllers, LWCs, Aura, and JavaScript to ensure smooth and effective integration with Salesforce Sales Cloud, enhancing functionality and performance.",
+    "new": "Leveraged Apex classes/controllers, LWCs, Aura, and JavaScript to ensure smooth and effective integration with Salesforce Sales Cloud, enhancing functionality and performance.",
+    "why": "First sentence copied from TaliPay's \"Performance Optimization\" approach"
+  },
+  {
+    "_id": "caseStudy-4d806493-75d4-4c26-bcd5-51beaf18ab30",
+    "slug": "decisionsondemand",
+    "op": "setItemField",
+    "path": "results",
+    "key": "3e67345548ab",
+    "field": "description",
+    "old": "Delivered a faster, more accessible web platform that meets the needs of logistics companies, ensuring a user-friendly interface and efficient financial management.",
+    "new": "Delivered a reliable, scalable, and customizable solution that meets the evolving needs of businesses.",
+    "why": "Description was TaliPay's (\"logistics companies ... financial management\"); replacement from own conclusion \"ensured a reliable, scalable, and customizable solution that meets the evolving needs of businesses\""
+  },
+  {
+    "_id": "caseStudy-503dcfa2-a090-47ec-b219-8edbc65c6324",
+    "slug": "getdandy",
+    "op": "setItemField",
+    "path": "ourapproach",
+    "key": "3a1676202b23",
+    "field": "description",
+    "old": "The QA team on our side performed troubleshooting tests that mimicked how real users would interact by taking user journeys, slayer upgrades, and the referral system to the forefront.",
+    "new": "The QA team on our side performed troubleshooting tests that mimicked how real users would interact across web browsers, iOS/Android and BrowserStack.",
+    "why": "\"slayer upgrades, and the referral system\" copied from Bubblehouse; replaced with own tools \"Manual Testing: Web browsers, iOS/Android and BrowserStack\""
+  },
+  {
+    "_id": "caseStudy-503dcfa2-a090-47ec-b219-8edbc65c6324",
+    "slug": "getdandy",
+    "op": "set",
+    "path": "conclusion",
+    "old": "The GetDandy project showcased the successful collaboration between our development and QA teams in delivering a loyalty solution. The seamless integration, comprehensive testing, and effective release management contributed to the project's success, resulting in increased loyalty and lifetime value for GetDandy clients. The utilization of tools like Jira played a crucial role in managing and streamlining the testing process.",
+    "new": "The GetDandy project showcased the successful collaboration between our development and QA teams in delivering an AI-driven review management solution. Comprehensive testing and effective release management contributed to the project's success.",
+    "why": "Removed loyalty text (Bubblehouse) and the Jira sentence (Jira is not in Getdandy's tools); \"AI-driven review management\" from brief/goals"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "set",
+    "path": "briefdescription",
+    "old": "Impak, a leading international professional services firm, sought to enhance its efficiency and reliability in software testing. With a focus on outsourcing, consulting, and technological education, Abacus needed a robust solution to streamline its testing processes. Codeautomation, a seasoned software development and testing company, was enlisted to implement automation frameworks leveraging Python and ReactJS for development, along with Selenium WebDriver, Appium, BrowserStack, and Jenkins for testing. ",
+    "new": "Impakt is an AI-powered fitness platform that offers personalized coaching and social fitness features. Users stay in contact with each other and compete for their fitness goals individually or in teams using computer vision. CodeAutomation tested the Impakt Unity mobile game, using AltUnity for automation testing and Jira for project management.",
+    "why": "Abacus case study text, not this client; replacement from card, scope, Application Type \"Unity Mobile Game\" and tools \"ALTUnity\", \"Jira\""
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "setItemField",
+    "path": "goals",
+    "key": "ba8a932d711d",
+    "field": "description",
+    "old": "Increase brand visibility by promoting impactful corporate social responsibility initiatives globally",
+    "new": "Let users compete for their fitness goals individually or in teams using computer vision.",
+    "why": "Goal (CSR initiatives) does not fit Impakt; rewritten from scope"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "setItemField",
+    "path": "goals",
+    "key": "32e1daf1c107",
+    "field": "description",
+    "old": "Improve lead generation by offering insightful resources and engaging content for visitors",
+    "new": "Offer personalized coaching and social fitness features that connect fitness enthusiasts around the world.",
+    "why": "Goal (lead generation) does not fit Impakt; rewritten from card and scope"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "33534aba0e8e",
+    "old": "Abacus was overwhelmed by manual testing efforts, leading to delays in the release cycle. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "5cb87c5444b0",
+    "old": "With a mix of web and mobile applications developed using Python and ReactJS, testing across multiple platforms required a versatile approach. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "b9c7efca9cb1",
+    "old": "Abacus lacked the resources and expertise to implement and maintain robust automation frameworks.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "e5d766174c52",
+    "old": "Codeautomation deeply analyzed Abacus' specific testing needs and challenges.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "setItemField",
+    "path": "ourapproach",
+    "key": "42083a9e5930",
+    "field": "heading",
+    "old": "Custom Framework Development",
+    "new": "Automation Testing",
+    "why": "Abacus case study text, not this client; replacement based on tools \"Automation Testing(ALTUnity)\""
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "setItemField",
+    "path": "ourapproach",
+    "key": "42083a9e5930",
+    "field": "description",
+    "old": "Developed automation frameworks with Selenium WebDriver and Appium, tailored for Abacus' Python and ReactJS technologies.",
+    "new": "Automated testing of the Impakt Unity mobile game with AltUnity, with Jira for project management.",
+    "why": "Based on tools \"ALTUnity\", \"Jira\" and Application Type \"Unity Mobile Game\""
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "aa5d45528400",
+    "old": "Integrated these frameworks with Jenkins, enabling automated test executions with every code commit for faster releases.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "17102b303338",
+    "old": " For efficient testing across multiple browsers and devices we have used Physical  Devices.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "b0781a1efbee",
+    "old": "Integrated Jira and ALM for robust test case management and defect tracking.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "69ced0e8a5d1",
+    "old": "Ensured smooth integration of frameworks with Abacus' existing infrastructure.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "e57112baca94",
+    "old": "Conducted training sessions and provided comprehensive documentation to Abacus' team.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "f432675a9d84",
+    "old": "Provided continuous support to ensure the frameworks' effective operation and resolve any arising issues.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "f37fd4698f28",
+    "old": "Streamlined Abacus' testing processes, enhanced software delivery quality, and speed.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "results",
+    "key": "3c19192e63f9",
+    "old": "Automation significantly reduced the time and effort required for testing, accelerating the release cycle for Abacus' applications.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "results",
+    "key": "625a9313d42e",
+    "old": "By running automated tests across multiple platforms and devices, Abacus achieved broader test coverage, enhancing the overall quality of its software.  Cost Savings: Abacus realized substantial cost savings by reducing manual testing efforts and minimizing defects in production. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "results",
+    "key": "c6734851e23a",
+    "old": "Automation ensured consistent and reliable test execution, minimizing the risk of regression defects. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "removeItem",
+    "path": "results",
+    "key": "3e67345548ab",
+    "old": "Integration with CI/CD pipelines and test management tools streamlined testing processes, enabling faster feedback and decision-making.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-50b1f209-7efa-4beb-a7e3-cfd0d9e54d21",
+    "slug": "impakt",
+    "op": "set",
+    "path": "conclusion",
+    "old": "Through collaboration with Codeautomation, Abacus successfully transformed its testing processes, leveraging automation to improve efficiency, reliability, and quality. Abacus optimized its testing efforts by implementing custom automation frameworks and integrating with CI/CD pipelines and cloud-based testing platforms and achieved significant business benefits. Codeautomation's expertise and support were instrumental in driving this successful automation initiative, positioning Abacus for continued success in its software development endeavors",
+    "new": "Impakt connects fitness enthusiasts around the world, letting them compete for their fitness goals individually or in teams using computer vision. CodeAutomation supported the platform with automation testing of its Unity mobile game using AltUnity.",
+    "why": "Abacus case study text, not this client; replacement from scope, Application Type and tools"
+  },
+  {
+    "_id": "caseStudy-5a4b4827-6d88-45cb-8fa3-e346eb868bc1",
+    "slug": "al-maryah",
+    "op": "set",
+    "path": "blogheading",
+    "old": "with Closinglock",
+    "new": "with Al Maryah Corporate",
+    "why": "Heading said \"with Closinglock\" (copied from Closinglock)"
+  },
+  {
+    "_id": "caseStudy-5a4b4827-6d88-45cb-8fa3-e346eb868bc1",
+    "slug": "al-maryah",
+    "op": "setItemField",
+    "path": "chanllangesfaced",
+    "key": "b9c7efca9cb1",
+    "field": "description",
+    "old": "Tailoring Financial Service Features to Fit Localized Business Models",
+    "new": "Building a backend capable of supporting enterprise-level operations while maintaining data security and scalability.",
+    "why": "Description repeated the next challenge's heading; rewritten from own approach \"Built a robust backend system capable of supporting enterprise-level operations while maintaining data security and scalability\""
+  },
+  {
+    "_id": "caseStudy-60e174f4-fcc5-484c-acb2-f84b828a2a6c",
+    "slug": "topt",
+    "op": "setItemField",
+    "path": "briefitemsarray",
+    "key": "20f307134369",
+    "field": "value",
+    "old": "Mobile App",
+    "new": "Staff Augmentation",
+    "why": "Service Type and Application Type values were swapped"
+  },
+  {
+    "_id": "caseStudy-60e174f4-fcc5-484c-acb2-f84b828a2a6c",
+    "slug": "topt",
+    "op": "setItemField",
+    "path": "briefitemsarray",
+    "key": "5c4c0a539133",
+    "field": "value",
+    "old": "Staff Augmentation",
+    "new": "Mobile App",
+    "why": "Service Type and Application Type values were swapped"
+  },
+  {
+    "_id": "caseStudy-60e174f4-fcc5-484c-acb2-f84b828a2a6c",
+    "slug": "topt",
+    "op": "setItemField",
+    "path": "features",
+    "key": "64cf910b5805",
+    "field": "heading",
+    "old": "G3MS Mobile App Features",
+    "new": "TopT Web App Features",
+    "why": "Heading copied from G3MS; matches description \"TopT Web App Features\""
+  },
+  {
+    "_id": "caseStudy-6d7bd9a8-bcea-49cb-9a63-8ec712928cdf",
+    "slug": "funnelbeam",
+    "op": "setItemField",
+    "path": "features",
+    "key": "64cf910b5805",
+    "field": "description",
+    "old": "FunnelBeam Web Features  -  CRM Implementation and Customization By CodeAutomation",
+    "new": "FunnelBeam Web Features - Developed and Tested By CodeAutomation",
+    "why": "Description copied from Decisions on Demand (\"CRM Implementation and Customization\"); replacement from brief \"Developed and rigorously tested by CodeAutomation\""
+  },
+  {
+    "_id": "caseStudy-6eb64751-a632-494b-ade4-b4845ba6cafe",
+    "slug": "webremarks",
+    "op": "set",
+    "path": "conclusion",
+    "old": "Through collaboration with Codeautomation, Abacus successfully transformed its testing processes, leveraging automation to improve efficiency, reliability, and quality. Abacus optimized its testing efforts by implementing custom automation frameworks and integrating with CI/CD pipelines and cloud-based testing platforms and achieved significant business benefits. Codeautomation's expertise and support were instrumental in driving this successful automation initiative, positioning Abacus for continued success in its software development endeavors",
+    "new": "WebRemarks gives businesses one platform to monitor, manage and enhance their online reputation, aggregating reviews from multiple sources and providing actionable insights. CodeAutomation developed and tested the WebRemarks web platform.",
+    "why": "Abacus case study text, not this client; replacement from brief and features \"Developed and Tested by CodeAutomation\""
+  },
+  {
+    "_id": "caseStudy-802c89c4-5327-4087-9332-c242d2315f06",
+    "slug": "vested-finance",
+    "op": "set",
+    "path": "projectscopecontent",
+    "old": "CodeAutomation developed the Web, iOS and Adnroid application, end to end testing including manual and automation. Implementing the CI/CD pipelines, process using Jira and automation for Unit Tests. ",
+    "new": "CodeAutomation developed the Web, iOS and Android application, end to end testing including manual and automation. Implementing the CI/CD pipelines, process using Jira and automation for Unit Tests. ",
+    "why": "Typo"
+  },
+  {
+    "_id": "caseStudy-802c89c4-5327-4087-9332-c242d2315f06",
+    "slug": "vested-finance",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "6cf3023fc64f",
+    "old": "Multiple aspects of the system implementing diversity in general, as well as collectibles, and referrals were considered as potential problems. There were test drives that revealed some problems which were then ironed out before the solution went live.",
+    "why": "\"collectibles, and referrals\" line copied from Bubblehouse"
+  },
+  {
+    "_id": "caseStudy-802c89c4-5327-4087-9332-c242d2315f06",
+    "slug": "vested-finance",
+    "op": "set",
+    "path": "conclusionheading",
+    "old": "Results",
+    "new": "Conclusion",
+    "why": "Conclusion heading read \"Results\", duplicating the results section heading"
+  },
+  {
+    "_id": "caseStudy-845aae3d-fb69-4beb-aab6-fdd931c0a183",
+    "slug": "gohighlevel-email-newsletter-outreach",
+    "op": "set",
+    "path": "listing.cardDescription",
+    "old": "Scalable GHL account setup with end-to-end automations for multiple clients",
+    "new": "Automated newsletters, drip campaigns and follow-ups in GoHighLevel for 1,000+ subscribers, with batch sending, personalization and analytics.",
+    "why": "Card described the other GHL project (multi-client account); replacement from own scope \"engage 1000+ subscribers through newsletters, drip campaigns, and follow-ups ... automation, batching, personalization, and analytics\""
+  },
+  {
+    "_id": "caseStudy-8859ba31-f586-4803-b194-1a73a61abc63",
+    "slug": "innroad",
+    "op": "setItemField",
+    "path": "briefitemsarray",
+    "key": "48e475f73c0c",
+    "field": "value",
+    "old": "SaaS - Hospital and Property management",
+    "new": "SaaS - Hospitality and Property management",
+    "why": "\"Hospital\" should be hospitality (hotel management)"
+  },
+  {
+    "_id": "caseStudy-8859ba31-f586-4803-b194-1a73a61abc63",
+    "slug": "innroad",
+    "op": "setItemField",
+    "path": "chanllangesfaced",
+    "key": "a9b710e09813",
+    "field": "heading",
+    "old": "ReactJS",
+    "new": "Keeping Availability and Rates in Sync",
+    "why": "ReactJS challenge does not fit (stack is Angular/C#); replacement from own goal \"Synchronize room availability and rates across multiple booking platforms\""
+  },
+  {
+    "_id": "caseStudy-8859ba31-f586-4803-b194-1a73a61abc63",
+    "slug": "innroad",
+    "op": "setItemField",
+    "path": "chanllangesfaced",
+    "key": "a9b710e09813",
+    "field": "description",
+    "old": "Working with ReactJS presents several challenges, particularly as applications scale in complexity and size. Performance optimization can be a major hurdle, as developers need to manage unnecessary re-renders and optimize component loading to ensure smooth user experiences. ",
+    "new": "Room availability and rates had to stay synchronized across multiple booking platforms.",
+    "why": "Based on own goal \"Synchronize room availability and rates across multiple booking platforms\""
+  },
+  {
+    "_id": "caseStudy-8859ba31-f586-4803-b194-1a73a61abc63",
+    "slug": "innroad",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "023184be0fb2",
+    "old": "Developing AI tools comes with challenges, including ethical considerations like privacy, bias in AI models, and the displacement of jobs. Technical challenges include managing large datasets, choosing the right algorithms, and ensuring that AI systems are secure and scalable.",
+    "why": "Generic AI-tools challenge; innRoad text describes no AI work"
+  },
+  {
+    "_id": "caseStudy-8859ba31-f586-4803-b194-1a73a61abc63",
+    "slug": "innroad",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "5ed82ecd4ee5",
+    "old": "Multiple aspects of the system implementing diversity in general, as well as collectibles, and referrals were considered as potential problems. There were test drives that revealed some problems which were then ironed out before the solution went live.",
+    "why": "\"collectibles, and referrals\" line copied from Bubblehouse"
+  },
+  {
+    "_id": "caseStudy-8859ba31-f586-4803-b194-1a73a61abc63",
+    "slug": "innroad",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "d56ca2f565d2",
+    "old": "Our approach to ReactJS development centers on building robust, scalable, and maintainable applications that deliver exceptional performance and user experiences. We prioritize a deep understanding of React's core principles, ensuring that our team leverages React's virtual DOM and component lifecycle efficiently to prevent unnecessary re-renders and optimize performance.",
+    "why": "ReactJS approach; innRoad's tools are Angular & NestJS and C#"
+  },
+  {
+    "_id": "caseStudy-8859ba31-f586-4803-b194-1a73a61abc63",
+    "slug": "innroad",
+    "op": "setItemField",
+    "path": "ourapproach",
+    "key": "f84b9ed08519",
+    "field": "description",
+    "old": "The QA team on our side performed troubleshooting tests that mimicked how real users would interact by taking user journeys, slayer upgrades, and the referral system to the forefront.",
+    "new": "The QA team on our side performed troubleshooting tests that mimicked how real users would interact by taking user journeys to the forefront.",
+    "why": "\"slayer upgrades, and the referral system\" copied from Bubblehouse"
+  },
+  {
+    "_id": "caseStudy-8859ba31-f586-4803-b194-1a73a61abc63",
+    "slug": "innroad",
+    "op": "setItemField",
+    "path": "ourapproach",
+    "key": "909d01536ae2",
+    "field": "description",
+    "old": "The automated scripts were then designed to do the repetitious and the time consuming tests thus the shorter testing cycle helped other facets of the development process. Selenium Webdriver, and JUnit were used for this.",
+    "new": "The automated scripts were then designed to do the repetitious and the time consuming tests thus the shorter testing cycle helped other facets of the development process. Playwright was used for this.",
+    "why": "Named tools conflicted with innRoad's tools \"QA Testing: Playwright\""
+  },
+  {
+    "_id": "caseStudy-8859ba31-f586-4803-b194-1a73a61abc63",
+    "slug": "innroad",
+    "op": "setItemField",
+    "path": "results",
+    "key": "b4f9818ec0f9",
+    "field": "heading",
+    "old": "Reliable Functionality",
+    "new": "Developed and Tested",
+    "why": "Loyalty text (Bubblehouse); replacement from features \"InnRoad Web Features - Developed and Tested By CodeAutomation\" and tools"
+  },
+  {
+    "_id": "caseStudy-8859ba31-f586-4803-b194-1a73a61abc63",
+    "slug": "innroad",
+    "op": "setItemField",
+    "path": "results",
+    "key": "b4f9818ec0f9",
+    "field": "description",
+    "old": "Effective interviewing process, where both manual and automated testing were incorporated, created reliable loyalty features that did not lead to any problems with errors or issues.",
+    "new": "CodeAutomation developed and tested innRoad's web features, with Playwright for QA automation and Jira and TestRail for test management.",
+    "why": "Based on features and tools \"Playwright\", \"Jira & TestRail\""
+  },
+  {
+    "_id": "caseStudy-8859ba31-f586-4803-b194-1a73a61abc63",
+    "slug": "innroad",
+    "op": "removeItem",
+    "path": "results",
+    "key": "ce7d9233f944",
+    "old": "Inroad's started undoubtedly as a loyalty solution which subsequently resulted in increased customer loyalty and improved customer lifetime value for businesses.",
+    "why": "Bubblehouse \"loyalty solution\" text, not this client"
+  },
+  {
+    "_id": "caseStudy-8859ba31-f586-4803-b194-1a73a61abc63",
+    "slug": "innroad",
+    "op": "set",
+    "path": "conclusion",
+    "old": "The InnRoad project showcased the successful collaboration between our development and QA teams in delivering a loyalty solution. The seamless integration, comprehensive testing, and effective release management contributed to the project's success, resulting in increased loyalty and lifetime value for InnRoad clients. The utilization of tools like Jira played a crucial role in managing and streamlining the testing process.",
+    "new": "The InnRoad project showcased the successful collaboration between our development and QA teams in delivering a hotel management solution. Comprehensive testing and effective release management contributed to the project's success. The utilization of tools like Jira played a crucial role in managing and streamlining the testing process.",
+    "why": "Removed loyalty text (Bubblehouse); \"hotel management solution\" from scope; rest is original wording"
+  },
+  {
+    "_id": "caseStudy-8a6cc0b8-0fc0-41dd-a48d-9165f9e8f731",
+    "slug": "house-arrest",
+    "op": "set",
+    "path": "briefdescription",
+    "old": "E-Cell provides advanced house arrest solutions, offering client and admin applications for seamless monitoring and management. Their technology ensures compliance, enhances security, and streamlines the supervision process for law enforcement and judicial systems. CodeAutomation provides comprehensive services to Topt, including Web3 development, mobile app development, QA manual and automation testing, and Appium testing. Our expertise ensures secure, scalable solutions and flawless app performance across platforms, driving excellence in your business.",
+    "new": "E-Cell provides advanced house arrest solutions, offering client and admin applications for seamless monitoring and management. Their technology ensures compliance, enhances security, and streamlines the supervision process for law enforcement and judicial systems.",
+    "why": "Removed pasted Topt paragraph"
+  },
+  {
+    "_id": "caseStudy-8a6cc0b8-0fc0-41dd-a48d-9165f9e8f731",
+    "slug": "house-arrest",
+    "op": "set",
+    "path": "listing.cardDescription",
+    "old": "E-Cell House Arrest specializes in dynamic and innovative home automation solutions.",
+    "new": "E-Cell House Arrest provides offender monitoring apps with real-time check-in requests and location tracking for law enforcement.",
+    "why": "Card said \"home automation\"; replacement from scope \"offender monitoring solution empowering law enforcement ... real-time Check-in requests and Location tracking\""
+  },
+  {
+    "_id": "caseStudy-8a6cc0b8-0fc0-41dd-a48d-9165f9e8f731",
+    "slug": "house-arrest",
+    "op": "set",
+    "path": "conclusion",
+    "old": "The House Arrest project showcased the successful collaboration between our development and QA teams in delivering loyalty solution. The seamless integration, comprehensive testing, and effective release management contributed to the project's success, resulting in increased loyalty and lifetime value for House Arrest clients. The utilization of tools like Figma played a crucial role in managing and streamlining the Designing process.",
+    "new": "The House Arrest project showcased the successful collaboration between our development and QA teams in delivering an offender monitoring solution with real-time check-in requests and location tracking for iOS and Android. The utilization of tools like Figma played a crucial role in managing and streamlining the Designing process.",
+    "why": "Removed loyalty text (Bubblehouse); replacement phrase from scope and Application Type \"Mobile Apps (iOS/Android)\"; Figma sentence is original"
+  },
+  {
+    "_id": "caseStudy-98991309-6249-4162-b707-4c1134262526",
+    "slug": "g3ms",
+    "op": "setItemField",
+    "path": "ourapproach",
+    "key": "e5d766174c52",
+    "field": "description",
+    "old": "Conducted a comprehensive analysis of FunnelBeam's requirements and objectives to create a detailed project roadmap.Implemented Jira and Scrum methodologies for structured and agile project management, ensuring clear task definitions, prioritization, and timely completions.",
+    "new": "Implemented Jira and Scrum methodologies for structured and agile project management, ensuring clear task definitions, prioritization, and timely completions.",
+    "why": "Sentence names FunnelBeam (copy-paste)"
+  },
+  {
+    "_id": "caseStudy-98991309-6249-4162-b707-4c1134262526",
+    "slug": "g3ms",
+    "op": "setItemField",
+    "path": "goals",
+    "key": "d1583d8d110d",
+    "field": "description",
+    "old": "Provide tailored coaching solutions to help individuals achieve personal and professional growth",
+    "new": "Deliver engaging, TikTok-style video lessons for K-12 students, aligned with state standards.",
+    "why": "Goals described a coaching/mentorship product; rewritten from own brief (TikTok-style lessons, state standards, real-time progress monitoring, AI-driven analysis, virtual currency incentives)"
+  },
+  {
+    "_id": "caseStudy-98991309-6249-4162-b707-4c1134262526",
+    "slug": "g3ms",
+    "op": "setItemField",
+    "path": "goals",
+    "key": "71f205025ba1",
+    "field": "description",
+    "old": "Deliver personalized mentorship and training programs for enhancing skills and career development",
+    "new": "Monitor student progress in real time and use AI-driven analysis to identify learning gaps and personalize instruction.",
+    "why": "Goals described a coaching/mentorship product; rewritten from own brief (TikTok-style lessons, state standards, real-time progress monitoring, AI-driven analysis, virtual currency incentives)"
+  },
+  {
+    "_id": "caseStudy-98991309-6249-4162-b707-4c1134262526",
+    "slug": "g3ms",
+    "op": "setItemField",
+    "path": "goals",
+    "key": "cea9e7e403a8",
+    "field": "description",
+    "old": "Foster a supportive community that connects clients with experienced coaches and mentors",
+    "new": "Motivate students with targeted assessments and positive virtual currency incentives.",
+    "why": "Goals described a coaching/mentorship product; rewritten from own brief (TikTok-style lessons, state standards, real-time progress monitoring, AI-driven analysis, virtual currency incentives)"
+  },
+  {
+    "_id": "caseStudy-98991309-6249-4162-b707-4c1134262526",
+    "slug": "g3ms",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "2d84166618ee",
+    "old": "Ensuring the platform adhered to stringent security standards and complied with data protection regulations was crucial to safeguard sensitive business data.",
+    "why": "Security challenge copied verbatim from FunnelBeam"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "set",
+    "path": "briefdescription",
+    "old": "Ambient, a leading international professional services firm, sought to enhance its efficiency and reliability in software testing. With a focus on outsourcing, consulting, and technological education, Abacus needed a robust solution to streamline its testing processes. Codeautomation, a seasoned software development and testing company, was enlisted to implement automation frameworks leveraging Python and ReactJS for development, along with Selenium WebDriver, Appium, BrowserStack, and Jenkins for testing. ",
+    "new": "Ambient.ai uses AI and computer vision to enhance physical security by proactively monitoring and responding to threats. The platform integrates with existing security systems and monitors for hundreds of threats 24/7, including unauthorized entries and perimeter breaches. CodeAutomation developed and tested the Ambient web app.",
+    "why": "Abacus case study text, not this client; replacement from card, scope and features \"Ambient Web App Features - Developed and Tested by CodeAutomation\""
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "setItemField",
+    "path": "briefitemsarray",
+    "key": "5c4c0a539133",
+    "field": "value",
+    "old": "Blockchain Website",
+    "new": "Web App",
+    "why": "\"Blockchain Website\" is wrong; features say \"Ambient Web App Features\""
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "33534aba0e8e",
+    "old": "Abacus was overwhelmed by manual testing efforts, leading to delays in the release cycle. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "5cb87c5444b0",
+    "old": "With a mix of web and mobile applications developed using Python and ReactJS, testing across multiple platforms required a versatile approach. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "b9c7efca9cb1",
+    "old": "Abacus lacked the resources and expertise to implement and maintain robust automation frameworks.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "e5d766174c52",
+    "old": "Codeautomation deeply analyzed Abacus' specific testing needs and challenges.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "42083a9e5930",
+    "old": "Developed automation frameworks with Selenium WebDriver and Appium, tailored for Abacus' Python and ReactJS technologies.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "aa5d45528400",
+    "old": "Integrated these frameworks with Jenkins, enabling automated test executions with every code commit for faster releases.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "17102b303338",
+    "old": " For efficient testing across multiple browsers and devices we have used Physical  Devices.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "b0781a1efbee",
+    "old": "Integrated Jira and ALM for robust test case management and defect tracking.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "69ced0e8a5d1",
+    "old": "Ensured smooth integration of frameworks with Abacus' existing infrastructure.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "e57112baca94",
+    "old": "Conducted training sessions and provided comprehensive documentation to Abacus' team.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "f432675a9d84",
+    "old": "Provided continuous support to ensure the frameworks' effective operation and resolve any arising issues.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "f37fd4698f28",
+    "old": "Streamlined Abacus' testing processes, enhanced software delivery quality, and speed.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "results",
+    "key": "3c19192e63f9",
+    "old": "Automation significantly reduced the time and effort required for testing, accelerating the release cycle for Abacus' applications.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "results",
+    "key": "625a9313d42e",
+    "old": "By running automated tests across multiple platforms and devices, Abacus achieved broader test coverage, enhancing the overall quality of its software.  Cost Savings: Abacus realized substantial cost savings by reducing manual testing efforts and minimizing defects in production. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "results",
+    "key": "c6734851e23a",
+    "old": "Automation ensured consistent and reliable test execution, minimizing the risk of regression defects. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "removeItem",
+    "path": "results",
+    "key": "3e67345548ab",
+    "old": "Integration with CI/CD pipelines and test management tools streamlined testing processes, enabling faster feedback and decision-making.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-9daf7d08-f8fe-46bc-8ad0-46376b8128db",
+    "slug": "ambient",
+    "op": "set",
+    "path": "conclusion",
+    "old": "Through collaboration with Codeautomation, Abacus successfully transformed its testing processes, leveraging automation to improve efficiency, reliability, and quality. Abacus optimized its testing efforts by implementing custom automation frameworks and integrating with CI/CD pipelines and cloud-based testing platforms and achieved significant business benefits. Codeautomation's expertise and support were instrumental in driving this successful automation initiative, positioning Abacus for continued success in its software development endeavors",
+    "new": "Ambient.ai combines AI and computer vision with existing security systems to provide real-time threat detection and response, helping security teams proactively intervene. CodeAutomation developed and tested the Ambient web app.",
+    "why": "Abacus case study text, not this client; replacement from scope \"real-time threat detection and response ... proactively intervene\" and features"
+  },
+  {
+    "_id": "caseStudy-aff382ff-699d-42d4-a645-7bd2cb111bc6",
+    "slug": "elviajero",
+    "op": "set",
+    "path": "listing.cardDescription",
+    "old": "El Viajero offers exceptional boat rentals, jet skis, and water sports in Puerto Rico, delivering unforgettable adventures and scenic views.",
+    "new": "El Viajero PR connects travelers with authentic Puerto Rican experiences through curated recommendations, interactive maps and secure booking.",
+    "why": "Card (boat rentals, jet skis) conflicted with the body; replacement from scope \"bridges the gap between travelers and authentic Puerto Rican experiences\", Mapbox maps and Stripe booking payments"
+  },
+  {
+    "_id": "caseStudy-b2eaf9be-361c-4121-ba00-29c3258382e9",
+    "slug": "virusgeeks",
+    "op": "setItemField",
+    "path": "features",
+    "key": "e08fdff985c5",
+    "field": "heading",
+    "old": "VirusGreeks Features",
+    "new": "VirusGeeks Features",
+    "why": "Typo"
+  },
+  {
+    "_id": "caseStudy-b7313a15-557e-4db2-bddb-c0d0e7a40d3a",
+    "slug": "rubix",
+    "op": "setItemField",
+    "path": "briefitemsarray",
+    "key": "aa354d0b8aa4",
+    "field": "value",
+    "old": "Blockchain development",
+    "new": "Industrial Distribution",
+    "why": "\"Blockchain development\" is wrong; brief/conclusion: \"European distributor of industrial products\", \"industrial distribution and services sector\""
+  },
+  {
+    "_id": "caseStudy-b7313a15-557e-4db2-bddb-c0d0e7a40d3a",
+    "slug": "rubix",
+    "op": "setItemField",
+    "path": "features",
+    "key": "64cf910b5805",
+    "field": "heading",
+    "old": "G3MS Mobile App Features",
+    "new": "Rubix Web App Features",
+    "why": "Heading copied from G3MS; matches description"
+  },
+  {
+    "_id": "caseStudy-b9ac2f29-57d8-426c-bee0-46f0661f02a5",
+    "slug": "bubblehouse",
+    "op": "set",
+    "path": "briefdescription",
+    "old": "Welcome to CodeAutomation's innovative House Arrest Monitoring System. This advanced offender monitoring solution empowers both law enforcement and offenders through real-time check-in requests and precise location tracking, ensuring safer communities. By leveraging efficient data management techniques and scalable architectures, our backend solutions adeptly handle increasing user loads and data volumes without compromising performance.",
+    "new": "Bubblehouse helps businesses and brands drive loyalty through tiers, collectibles, referrals and more. CodeAutomation developed and tested the Bubblehouse loyalty solution, integrated into the Shopify platform, using Zephyr for test management.",
+    "why": "Brief was House Arrest text; replacement from card, results \"seamlessly integrated into a Shopify platform\", features \"Developed and Tested By CodeAutomation\", tools \"Zephyr\""
+  },
+  {
+    "_id": "caseStudy-b9ac2f29-57d8-426c-bee0-46f0661f02a5",
+    "slug": "bubblehouse",
+    "op": "setItemField",
+    "path": "goals",
+    "key": "51c3ed9dbc43",
+    "field": "description",
+    "old": "Create a social marketplace for buying, selling, and discovering digital collectibles.",
+    "new": "Drive loyalty for businesses and brands through tiers, collectibles and referrals.",
+    "why": "Goals described an NFT/digital-art marketplace; rewritten from card, \"Integration Complexity\" challenge and results"
+  },
+  {
+    "_id": "caseStudy-b9ac2f29-57d8-426c-bee0-46f0661f02a5",
+    "slug": "bubblehouse",
+    "op": "setItemField",
+    "path": "goals",
+    "key": "4860a31da679",
+    "field": "description",
+    "old": "Empower artists to mint and monetize unique digital art and NFTs.",
+    "new": "Integrate the loyalty solution into the Shopify platform without disrupting the user experience.",
+    "why": "Goals described an NFT/digital-art marketplace; rewritten from card, \"Integration Complexity\" challenge and results"
+  },
+  {
+    "_id": "caseStudy-b9ac2f29-57d8-426c-bee0-46f0661f02a5",
+    "slug": "bubblehouse",
+    "op": "setItemField",
+    "path": "goals",
+    "key": "eace613fd7d3",
+    "field": "description",
+    "old": "Foster a vibrant community for creators, collectors, and enthusiasts of digital assets.",
+    "new": "Deliver reliable loyalty features through manual and automated testing.",
+    "why": "Goals described an NFT/digital-art marketplace; rewritten from card, \"Integration Complexity\" challenge and results"
+  },
+  {
+    "_id": "caseStudy-c105e1c7-2674-4940-ab12-cd733e6a44e9",
+    "slug": "publicinput",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "5a4b884bec48",
+    "old": "Multiple aspects of the system implementing diversity in general, as well as collectibles, and referrals were considered as potential problems. There were test drives that revealed some problems which were then ironed out before the solution went live.",
+    "why": "\"collectibles, and referrals\" line copied from Bubblehouse"
+  },
+  {
+    "_id": "caseStudy-c105e1c7-2674-4940-ab12-cd733e6a44e9",
+    "slug": "publicinput",
+    "op": "setItemField",
+    "path": "ourapproach",
+    "key": "00304cd16946",
+    "field": "heading",
+    "old": "Release Management",
+    "new": "Playwright",
+    "why": "Playwright approach was filed under the heading \"Release Management\""
+  },
+  {
+    "_id": "caseStudy-c105e1c7-2674-4940-ab12-cd733e6a44e9",
+    "slug": "publicinput",
+    "op": "setItemField",
+    "path": "results",
+    "key": "73e62dfc3d44",
+    "field": "heading",
+    "old": "Reliable Functionality",
+    "new": "Tested Web Features",
+    "why": "Loyalty text (Bubblehouse); replacement from features \"PublicInput Web Features - Tested By CodeAutomation\" and tools"
+  },
+  {
+    "_id": "caseStudy-c105e1c7-2674-4940-ab12-cd733e6a44e9",
+    "slug": "publicinput",
+    "op": "setItemField",
+    "path": "results",
+    "key": "73e62dfc3d44",
+    "field": "description",
+    "old": "Effective interviewing process, where both manual and automated testing were incorporated, created reliable loyalty features that did not lead to any problems with errors or issues.",
+    "new": "CodeAutomation tested PublicInput's web features, using Playwright for automation testing and Azure Pipelines for CI/CD.",
+    "why": "Based on features and tools \"Playwright\", \"Azure Pipelines\" and approach \"continuous integration/continuous delivery (CI/CD)\""
+  },
+  {
+    "_id": "caseStudy-c105e1c7-2674-4940-ab12-cd733e6a44e9",
+    "slug": "publicinput",
+    "op": "removeItem",
+    "path": "results",
+    "key": "3b90c8573375",
+    "old": "Publicinput started undoubtedly as a loyalty solution which subsequently resulted in increased customer loyalty and improved customer lifetime value for businesses.",
+    "why": "Bubblehouse \"loyalty solution\" text, not this client"
+  },
+  {
+    "_id": "caseStudy-c105e1c7-2674-4940-ab12-cd733e6a44e9",
+    "slug": "publicinput",
+    "op": "set",
+    "path": "conclusion",
+    "old": "The PublicInput project showcased the successful collaboration between our development and QA teams in delivering loyalty solution. The seamless integration, comprehensive testing, and effective release management contributed to the project's success, resulting in increased loyalty and lifetime value for PublicInput clients. The utilization of tools like Jira played a crucial role in managing and streamlining the testing process.",
+    "new": "The PublicInput project showcased the successful collaboration between our development and QA teams in testing a community engagement platform. The utilization of tools like Jira played a crucial role in managing and streamlining the testing process.",
+    "why": "Removed loyalty text (Bubblehouse); \"community engagement\" from blogheading/brief; Jira sentence is original"
+  },
+  {
+    "_id": "caseStudy-c3d10cb2-28b2-40e9-a56c-88e646e6b48f",
+    "slug": "abacus",
+    "op": "setItemField",
+    "path": "goals",
+    "key": "a1a04b120bae",
+    "field": "description",
+    "old": "Expand global financial services through innovative technology and tailored solutions.",
+    "new": "Research and implement Chat LLM capabilities and develop the platform's AI features.",
+    "why": "Goals described accounting/financial advisory services; rewritten from own scope \"Chat LLM research ... developed the AI features, QA manual and automation testing\" and brief"
+  },
+  {
+    "_id": "caseStudy-c3d10cb2-28b2-40e9-a56c-88e646e6b48f",
+    "slug": "abacus",
+    "op": "setItemField",
+    "path": "goals",
+    "key": "479a24c81bd6",
+    "field": "description",
+    "old": "Deliver exceptional client experiences with customized accounting and advisory services.",
+    "new": "Streamline testing with automation frameworks built on Selenium WebDriver, Appium, BrowserStack and Jenkins.",
+    "why": "Goals described accounting/financial advisory services; rewritten from own scope \"Chat LLM research ... developed the AI features, QA manual and automation testing\" and brief"
+  },
+  {
+    "_id": "caseStudy-c3d10cb2-28b2-40e9-a56c-88e646e6b48f",
+    "slug": "abacus",
+    "op": "setItemField",
+    "path": "goals",
+    "key": "208f5906ba6e",
+    "field": "description",
+    "old": "Enhance business growth by providing strategic financial planning and expert consulting.",
+    "new": "Combine manual and automated QA to improve the efficiency and reliability of software testing.",
+    "why": "Goals described accounting/financial advisory services; rewritten from own scope \"Chat LLM research ... developed the AI features, QA manual and automation testing\" and brief"
+  },
+  {
+    "_id": "caseStudy-dff52dd4-ead1-4ce3-9ac5-b19ec1f10808",
+    "slug": "yakka",
+    "op": "setItemField",
+    "path": "results",
+    "key": "a651c4455fde",
+    "field": "description",
+    "old": "Effective interviewing process, where both manual and automated testing were incorporated, created reliable loyalty features that did not lead to any problems with errors or issues.",
+    "new": "Customized Google Maps with interactive, dynamic tooltips and tested the app to deliver a reliable, high-performing platform.",
+    "why": "Loyalty text (Bubblehouse); replacement from own challenge (Google Maps tooltips), features \"Tested By CodeAutomation\" and conclusion \"ensured a reliable and high-performing platform\""
+  },
+  {
+    "_id": "caseStudy-dff52dd4-ead1-4ce3-9ac5-b19ec1f10808",
+    "slug": "yakka",
+    "op": "removeItem",
+    "path": "results",
+    "key": "d8db41063669",
+    "old": "Vested Finance started undoubtedly as a loyalty solution which subsequently resulted in increased customer loyalty and improved customer lifetime value for businesses.",
+    "why": "Result is about Vested Finance / loyalty"
+  },
+  {
+    "_id": "caseStudy-dff52dd4-ead1-4ce3-9ac5-b19ec1f10808",
+    "slug": "yakka",
+    "op": "set",
+    "path": "conclusion",
+    "old": "YAKKA has successfully transformed social networking by making it easier than ever to connect with like-minded individuals. Through our partnership, CodeAutomation delivered a seamless and efficient app development process, overcoming challenges such as customizing Google Maps and optimizing performance. Our comprehensive approach, utilizing tools like ReactJS, React Native, and Automation Testing, ensured a reliable and high-performing platform. As a result, YAKKA now offers users a vibrant and engaging experience, enhancing customer loyalty and lifetime value. With YAKKA, expanding your social circle has never been more accessible or enjoyable.",
+    "new": "YAKKA has successfully transformed social networking by making it easier than ever to connect with like-minded individuals. Through our partnership, CodeAutomation delivered a seamless and efficient app development process, overcoming challenges such as customizing Google Maps and optimizing performance. Our comprehensive approach, utilizing tools like ReactJS, React Native, and Automation Testing, ensured a reliable and high-performing platform. As a result, YAKKA now offers users a vibrant and engaging experience. With YAKKA, expanding your social circle has never been more accessible or enjoyable.",
+    "why": "Removed loyalty/LTV phrase (Bubblehouse)"
+  },
+  {
+    "_id": "caseStudy-e1bf69e5-a614-4c65-a214-85615d644582",
+    "slug": "closinglock",
+    "op": "set",
+    "path": "briefdescription",
+    "old": "Real estate transactions are fraught with risks—especially wire fraud. Closinglock’s mission was to secure the entire closing process with a digital solution. CodeAutomation partnered with them to design, develop, and test a next-gen platform that ensures secure fund transfers, safe document sharing, real-time messaging, and CRM-driven engagement—all optimized for both desktop and mobile users. CodeAutomation developed both Mac and Windows applications for WebRemarks and established their social media marketing strategy.",
+    "new": "Real estate transactions are fraught with risks—especially wire fraud. Closinglock’s mission was to secure the entire closing process with a digital solution. CodeAutomation partnered with them to design, develop, and test a next-gen platform that ensures secure fund transfers, safe document sharing, real-time messaging, and CRM-driven engagement—all optimized for both desktop and mobile users.",
+    "why": "Removed sentence about WebRemarks"
+  },
+  {
+    "_id": "caseStudy-e1bf69e5-a614-4c65-a214-85615d644582",
+    "slug": "closinglock",
+    "op": "setItemField",
+    "path": "briefitemsarray",
+    "key": "aa354d0b8aa4",
+    "field": "value",
+    "old": "Screen-host & video recording",
+    "new": "Real Estate",
+    "why": "Value was WebRemarks' (\"Screen-host & video recording\"); card/brief: real estate transactions"
+  },
+  {
+    "_id": "caseStudy-e1bf69e5-a614-4c65-a214-85615d644582",
+    "slug": "closinglock",
+    "op": "setItemField",
+    "path": "briefitemsarray",
+    "key": "5c4c0a539133",
+    "field": "value",
+    "old": "Desktop App",
+    "new": "Web App",
+    "why": "\"Desktop App\" was WebRemarks'; scope: \"built a secure, scalable web app\""
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "set",
+    "path": "briefdescription",
+    "old": "LetsGo, a leading international professional services firm, sought to enhance its efficiency and reliability in software testing. With a focus on outsourcing, consulting, and technological education, Abacus needed a robust solution to streamline its testing processes. Codeautomation, a seasoned software development and testing company, was enlisted to implement automation frameworks leveraging Python and ReactJS for development, along with Selenium WebDriver, Appium, BrowserStack, and Jenkins for testing. ",
+    "new": "Letshego is a financial services company focused on improving lives through inclusive finance solutions. Its LetsGo platform lets customers make payments, make transactions from anywhere in the world, borrow funds, buy or sell, and make savings. CodeAutomation developed and tested the LetsGo web and mobile apps.",
+    "why": "Abacus case study text, not this client; replacement from card, scope, Application Type \"Web and Mobile apps\" and features \"Developed and Tested by CodeAutomation\""
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "setItemField",
+    "path": "briefitemsarray",
+    "key": "aa354d0b8aa4",
+    "field": "value",
+    "old": "Insurance",
+    "new": "Financial Services",
+    "why": "\"Insurance\" conflicts with card \"financial services company\" and scope (payments, loans, savings)"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "33534aba0e8e",
+    "old": "Abacus was overwhelmed by manual testing efforts, leading to delays in the release cycle. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "5cb87c5444b0",
+    "old": "With a mix of web and mobile applications developed using Python and ReactJS, testing across multiple platforms required a versatile approach. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "b9c7efca9cb1",
+    "old": "Abacus lacked the resources and expertise to implement and maintain robust automation frameworks.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "e5d766174c52",
+    "old": "Codeautomation deeply analyzed Abacus' specific testing needs and challenges.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "42083a9e5930",
+    "old": "Developed automation frameworks with Selenium WebDriver and Appium, tailored for Abacus' Python and ReactJS technologies.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "aa5d45528400",
+    "old": "Integrated these frameworks with Jenkins, enabling automated test executions with every code commit for faster releases.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "17102b303338",
+    "old": " For efficient testing across multiple browsers and devices we have used Physical  Devices.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "b0781a1efbee",
+    "old": "Integrated Jira and ALM for robust test case management and defect tracking.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "69ced0e8a5d1",
+    "old": "Ensured smooth integration of frameworks with Abacus' existing infrastructure.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "e57112baca94",
+    "old": "Conducted training sessions and provided comprehensive documentation to Abacus' team.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "f432675a9d84",
+    "old": "Provided continuous support to ensure the frameworks' effective operation and resolve any arising issues.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "f37fd4698f28",
+    "old": "Streamlined Abacus' testing processes, enhanced software delivery quality, and speed.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "results",
+    "key": "3c19192e63f9",
+    "old": "Automation significantly reduced the time and effort required for testing, accelerating the release cycle for Abacus' applications.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "results",
+    "key": "625a9313d42e",
+    "old": "By running automated tests across multiple platforms and devices, Abacus achieved broader test coverage, enhancing the overall quality of its software.  Cost Savings: Abacus realized substantial cost savings by reducing manual testing efforts and minimizing defects in production. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "results",
+    "key": "c6734851e23a",
+    "old": "Automation ensured consistent and reliable test execution, minimizing the risk of regression defects. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "removeItem",
+    "path": "results",
+    "key": "3e67345548ab",
+    "old": "Integration with CI/CD pipelines and test management tools streamlined testing processes, enabling faster feedback and decision-making.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e638fc9f-2662-40db-b77f-6e83013e3ed8",
+    "slug": "letsgo",
+    "op": "set",
+    "path": "conclusion",
+    "old": "Through collaboration with Codeautomation, Abacus successfully transformed its testing processes, leveraging automation to improve efficiency, reliability, and quality. Abacus optimized its testing efforts by implementing custom automation frameworks and integrating with CI/CD pipelines and cloud-based testing platforms and achieved significant business benefits. Codeautomation's expertise and support were instrumental in driving this successful automation initiative, positioning Abacus for continued success in its software development endeavors",
+    "new": "LetsGo Digital gives Letshego customers one platform to make payments, transfer money, borrow, buy or sell, and save, in support of inclusive finance. CodeAutomation developed and tested the LetsGo web and mobile apps.",
+    "why": "Abacus case study text, not this client; replacement from card, scope and features"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "set",
+    "path": "briefdescription",
+    "old": "Unova, a leading international professional services firm, sought to enhance its efficiency and reliability in software testing. With a focus on outsourcing, consulting, and technological education, Abacus needed a robust solution to streamline its testing processes. Codeautomation, a seasoned software development and testing company, was enlisted to implement automation frameworks leveraging Python and ReactJS for development, along with Selenium WebDriver, Appium, BrowserStack, and Jenkins for testing. ",
+    "new": "Unova is a blockchain network focused on supply chain and asset management with privacy-enabled data distribution. Built on Web3, it leverages its own blockchain, smart contracts and dApps, and is powered by UON, its native cryptocurrency. CodeAutomation developed and tested the Unova web app.",
+    "why": "Abacus case study text, not this client; replacement from card, scope and features \"Unova Web App Features - Developed and Tested By CodeAutomation\""
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "33534aba0e8e",
+    "old": "Abacus was overwhelmed by manual testing efforts, leading to delays in the release cycle. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "5cb87c5444b0",
+    "old": "With a mix of web and mobile applications developed using Python and ReactJS, testing across multiple platforms required a versatile approach. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "chanllangesfaced",
+    "key": "b9c7efca9cb1",
+    "old": "Abacus lacked the resources and expertise to implement and maintain robust automation frameworks.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "e5d766174c52",
+    "old": "Codeautomation deeply analyzed Abacus' specific testing needs and challenges.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "42083a9e5930",
+    "old": "Developed automation frameworks with Selenium WebDriver and Appium, tailored for Abacus' Python and ReactJS technologies.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "aa5d45528400",
+    "old": "Integrated these frameworks with Jenkins, enabling automated test executions with every code commit for faster releases.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "17102b303338",
+    "old": " For efficient testing across multiple browsers and devices we have used Physical  Devices.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "b0781a1efbee",
+    "old": "Integrated Jira and ALM for robust test case management and defect tracking.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "69ced0e8a5d1",
+    "old": "Ensured smooth integration of frameworks with Abacus' existing infrastructure.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "e57112baca94",
+    "old": "Conducted training sessions and provided comprehensive documentation to Abacus' team.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "f432675a9d84",
+    "old": "Provided continuous support to ensure the frameworks' effective operation and resolve any arising issues.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "ourapproach",
+    "key": "f37fd4698f28",
+    "old": "Streamlined Abacus' testing processes, enhanced software delivery quality, and speed.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "results",
+    "key": "3c19192e63f9",
+    "old": "Automation significantly reduced the time and effort required for testing, accelerating the release cycle for Abacus' applications.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "results",
+    "key": "625a9313d42e",
+    "old": "By running automated tests across multiple platforms and devices, Abacus achieved broader test coverage, enhancing the overall quality of its software.  Cost Savings: Abacus realized substantial cost savings by reducing manual testing efforts and minimizing defects in production. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "results",
+    "key": "c6734851e23a",
+    "old": "Automation ensured consistent and reliable test execution, minimizing the risk of regression defects. ",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "removeItem",
+    "path": "results",
+    "key": "3e67345548ab",
+    "old": "Integration with CI/CD pipelines and test management tools streamlined testing processes, enabling faster feedback and decision-making.",
+    "why": "Abacus case study text, not this client"
+  },
+  {
+    "_id": "caseStudy-e65441ce-2c69-4eef-be86-758d0505294e",
+    "slug": "unova",
+    "op": "set",
+    "path": "conclusion",
+    "old": "Through collaboration with Codeautomation, Abacus successfully transformed its testing processes, leveraging automation to improve efficiency, reliability, and quality. Abacus optimized its testing efforts by implementing custom automation frameworks and integrating with CI/CD pipelines and cloud-based testing platforms and achieved significant business benefits. Codeautomation's expertise and support were instrumental in driving this successful automation initiative, positioning Abacus for continued success in its software development endeavors",
+    "new": "Unova's Web3 network gives businesses a blockchain foundation for supply chain and asset management, with privacy-enabled data distribution. CodeAutomation developed and tested the Unova web app.",
+    "why": "Abacus case study text, not this client; replacement from card, scope and features"
+  },
+  {
+    "_id": "caseStudy-eb45f953-a07f-44a3-a411-d376acb6756c",
+    "slug": "hedgepie",
+    "op": "set",
+    "path": "listing.cardDescription",
+    "old": "Simplified access to decentralized finance (DeFi) with a secure, transparent, and user-friendly platform.",
+    "new": "Simplified access to alternative investments like hedge funds and private equity, with a secure, transparent, and user-friendly platform.",
+    "why": "Card said DeFi; body (brief, challenges, conclusion) is about hedge funds, private equity and alternative investments, so the card follows the body"
+  },
+  {
+    "_id": "caseStudy-eb45f953-a07f-44a3-a411-d376acb6756c",
+    "slug": "hedgepie",
+    "op": "setItemField",
+    "path": "briefitemsarray",
+    "key": "aa354d0b8aa4",
+    "field": "value",
+    "old": "Blockchain development",
+    "new": "Fintech",
+    "why": "\"Blockchain development\" is wrong; body is about alternative investments and conclusion says \"the fintech space\""
+  },
+  {
+    "_id": "caseStudy-eb45f953-a07f-44a3-a411-d376acb6756c",
+    "slug": "hedgepie",
+    "op": "setItemField",
+    "path": "features",
+    "key": "64cf910b5805",
+    "field": "heading",
+    "old": "G3MS Mobile App Features",
+    "new": "HedgePie Web App Features",
+    "why": "Heading copied from G3MS; matches description"
+  }
+]

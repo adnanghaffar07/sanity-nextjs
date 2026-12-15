@@ -51,7 +51,7 @@ export default async function CaseStudyPage({ params }: Props) {
         />
       )}
       <CaseStudyHero study={study} />
-      <CaseStudyKeyResults results={study.keyResults} color={study.color} />
+      <CaseStudyKeyResults name={study.subtitle} results={study.keyResults} color={study.color} />
       {/* The intro and goals only show when the case study has project goals. */}
       {study.projectGoalsSection && (
         <>
