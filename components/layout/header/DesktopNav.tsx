@@ -33,9 +33,11 @@ function CardLink({ card }: { card: NavCard }) {
 }
 
 // A top-level item that opens a mega menu on hover (or click, for touch screens).
-function MenuItem({ id, label, open, setOpen, panelClass, children }: {
+// With href, the label itself links to that page and the arrow opens the menu.
+function MenuItem({ id, label, href, open, setOpen, panelClass, children }: {
   id: MenuId;
   label: string;
+  href?: string;
   open: MenuId | null;
   setOpen: (id: MenuId | null) => void;
   panelClass: string;
@@ -44,15 +46,32 @@ function MenuItem({ id, label, open, setOpen, panelClass, children }: {
   const isOpen = open === id;
   return (
     <li className="relative" onMouseEnter={() => setOpen(id)} onMouseLeave={() => setOpen(null)}>
-      <button
-        type="button"
-        aria-expanded={isOpen}
-        className="flex items-center text-white px-4 py-2 hover:underline cursor-pointer"
-        onClick={() => setOpen(isOpen ? null : id)}
-      >
-        {label}
-        <Chevron open={isOpen} />
-      </button>
+      {href ? (
+        <div className="flex items-center">
+          <Link href={href} onClick={() => setOpen(null)} className="text-white pl-4 py-2 hover:underline">
+            {label}
+          </Link>
+          <button
+            type="button"
+            aria-expanded={isOpen}
+            aria-label={`Show ${label} menu`}
+            className="flex items-center text-white pl-1 pr-4 py-2 cursor-pointer"
+            onClick={() => setOpen(isOpen ? null : id)}
+          >
+            <Chevron open={isOpen} />
+          </button>
+        </div>
+      ) : (
+        <button
+          type="button"
+          aria-expanded={isOpen}
+          className="flex items-center text-white px-4 py-2 hover:underline cursor-pointer"
+          onClick={() => setOpen(isOpen ? null : id)}
+        >
+          {label}
+          <Chevron open={isOpen} />
+        </button>
+      )}
       <div
         className={`absolute z-10 w-screen px-2 mt-2 transform -translate-x-1/2 transition-all duration-300 ${panelClass} ${isOpen ? "opacity-100 visible" : "opacity-0 invisible"}`}
         onClick={() => setOpen(null)}
@@ -77,7 +96,7 @@ export default function DesktopNav() {
         </Link>
       </li>
 
-      <MenuItem id="services" label="Services" open={open} setOpen={setOpen} panelClass="max-w-5xl left-[140%]">
+      <MenuItem id="services" label="Services" href="/services" open={open} setOpen={setOpen} panelClass="max-w-5xl left-[140%]">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
           {SERVICE_COLUMNS.map((column, index) => (
             <div key={index} className="grid grid-cols-1 gap-8">
