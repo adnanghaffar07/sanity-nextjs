@@ -189,19 +189,19 @@ const nextConfig = {
       },
       {
         source: "/services/service/stripe-payment-services",
-        destination: "/services/payment-platforms/stripe-payment-services",
+        destination: "/services/ecommerce-development",
         permanent: true,
       },
 
       // 🆕 CMS duplicates → canonical
       {
         source: "/services/headless-cms/sanity-headless",
-        destination: "/services/headless-cms-development-services/sanity-headless",
+        destination: "/services/headless-cms-development-services",
         permanent: true,
       },
       {
         source: "/services/headless-cms/contentful-headless",
-        destination: "/services/headless-cms-development-services/contentful-headless",
+        destination: "/services/headless-cms-development-services",
         permanent: true,
       },
       // {

@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { isGonePath } from "@/lib/gone-paths";
+import { redirectFor } from "@/lib/service-redirects";
 
 // Known spam/abuse sources (Tor exit nodes and other bad actors flagged from lead-form submissions). 
 const BLOCKED_IPS = new Set([
@@ -57,6 +58,14 @@ export function middleware(req: NextRequest) {
   const clientIp = getClientIp(req);
   if (clientIp && BLOCKED_IPS.has(clientIp)) {
     return new NextResponse("Access denied.", { status: 403 });
+  }
+
+  const redirectTo = redirectFor(req.nextUrl.pathname);
+  if (redirectTo) {
+    const url = req.nextUrl.clone();
+    url.pathname = redirectTo;
+    url.search = "";
+    return NextResponse.redirect(url, 308);
   }
 
   if (isGonePath(req.nextUrl.pathname)) {
