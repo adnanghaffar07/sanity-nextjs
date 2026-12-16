@@ -4,6 +4,8 @@ import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { submitForm } from '@/lib/forms/client/submitForm';
 import { useTurnstile, CAPTCHA_MISSING_MESSAGE } from "@/components/forms/useTurnstile";
+import CountryPhoneInput, { toInternational } from "@/components/forms/CountryPhoneInput";
+import { phoneNumberError, type PhoneCountry } from "@/lib/forms/phone-rules";
 
 
 type QuoteModalProps = {
@@ -23,6 +25,8 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
   const [error, setError] = useState('');
   const [success, setSuccess] = useState(false);
   const captcha = useTurnstile();
+  // Country chosen in the phone picker; sets how many digits the number needs.
+  const [phoneCountry, setPhoneCountry] = useState<PhoneCountry>();
   const router = useRouter();
 
 
@@ -53,6 +57,11 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
     setError('Please fill in all fields.');
     return;
   }
+  const phoneError = phoneNumberError(form.phone, phoneCountry, 'Phone number');
+  if (phoneError) {
+    setError(phoneError);
+    return;
+  }
   if (!captcha.token) {
     setError(CAPTCHA_MISSING_MESSAGE);
     return;
@@ -64,7 +73,7 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
 
   try {
     await submitForm('mobile-quote', {
-      fields: { name: form.name, email: form.email, phone: form.phone, lookingFor: 'Quote request', message: form.message },
+      fields: { name: form.name, email: form.email, phone: toInternational(form.phone, phoneCountry), lookingFor: 'Quote request', message: form.message },
       captchaToken: captcha.token,
     });
 
@@ -122,14 +131,16 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
             placeholder="Email Address*"
             className="w-full border  text-black border-gray-300 px-4 py-2 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-[#1d92fb]"
           />
-          <input
-            name="phone"
-            type="tel"
-            required
+          <CountryPhoneInput
             value={form.phone}
-            onChange={handleChange}
+            onChange={(phone, country) => {
+              setForm((prev) => ({ ...prev, phone }));
+              setPhoneCountry(country);
+            }}
+            required
             placeholder="Phone Number*"
-            className="w-full border  text-black border-gray-300 px-4 py-2 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-[#1d92fb]"
+            inputClassName="!rounded-md !border !border-gray-300 !py-2 !pr-4 !text-sm !leading-5 !text-black focus:!ring-2 focus:!ring-[#1d92fb]"
+            buttonClassName="!rounded-l-md !border-gray-300 !bg-white"
           />
           <textarea
             name="message"

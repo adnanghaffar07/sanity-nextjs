@@ -5,7 +5,8 @@ import { useRouter } from "next/navigation";
 import { submitForm } from "@/lib/forms/client/submitForm";
 import { useTurnstile, CAPTCHA_MISSING_MESSAGE } from "@/components/forms/useTurnstile";
 import { X, Mail, User, Phone, ArrowRight, Shield, Clock, Sparkles, Headphones } from "lucide-react";
-import PhoneInput from "react-phone-input-2";
+import PhoneInput, { type CountryData } from "react-phone-input-2";
+import { phoneNumberError, type PhoneCountry } from "@/lib/forms/phone-rules";
 import "react-phone-input-2/lib/style.css";
 
 type FormState = {
@@ -31,17 +32,18 @@ export default function AiRevenueLeadModal() {
   const [form, setForm] = useState<FormState>(INITIAL_FORM);
   const [touched, setTouched] = useState<Record<string, boolean>>({});
   const [focusedField, setFocusedField] = useState<string | null>(null);
+  // Country chosen in the phone picker; sets how many digits the number needs.
+  const [phoneCountry, setPhoneCountry] = useState<PhoneCountry>();
 
   const canSubmit = useMemo(() => {
-    const digits = form.phone.replace(/\D/g, "");
-    const validPhone = digits.length >= 10 && digits.length <= 15;
+    const validPhone = phoneNumberError(form.phone, phoneCountry) === "";
     return (
       form.firstName.trim().length > 1 &&
       form.email.trim().length > 4 &&
       form.email.includes('@') &&
       validPhone
     );
-  }, [form]);
+  }, [form, phoneCountry]);
 
   useEffect(() => {
     const autoOpenTimer = window.setTimeout(() => {
@@ -121,10 +123,7 @@ export default function AiRevenueLeadModal() {
     if (!touched[field]) return true;
     if (field === 'firstName') return value.trim().length > 1;
     if (field === 'email') return value.trim().length > 4 && value.includes('@');
-    if (field === 'phone') {
-      const digits = value.replace(/\D/g, "");
-      return digits.length >= 10 && digits.length <= 15;
-    }
+    if (field === 'phone') return phoneNumberError(value, phoneCountry) === "";
     return true;
   };
 
@@ -135,11 +134,7 @@ export default function AiRevenueLeadModal() {
       if (value.trim().length <= 4) return 'Email is required';
       if (!value.includes('@')) return 'Enter a valid email address';
     }
-    if (field === 'phone') {
-      const digits = value.replace(/\D/g, "");
-      if (digits.length < 10) return 'Enter a valid phone number';
-      if (digits.length > 15) return 'Phone number is too long';
-    }
+    if (field === 'phone') return phoneNumberError(value, phoneCountry, 'Phone number');
     return '';
   };
 
@@ -265,13 +260,17 @@ export default function AiRevenueLeadModal() {
                     setFocusedField(null);
                     setTouched(prev => ({ ...prev, phone: true }));
                   }}
-                  onChange={(value, data) =>
+                  onMount={(_value, data) => {
+                    if ("dialCode" in data) setPhoneCountry(data as CountryData);
+                  }}
+                  onChange={(value, data) => {
+                    if ("dialCode" in data) setPhoneCountry(data as CountryData);
                     setForm((prev) => ({
                       ...prev,
                       phone: value,
                       countryCode: "dialCode" in data ? `+${data.dialCode}` : prev.countryCode,
-                    }))
-                  }
+                    }));
+                  }}
                   inputProps={{
                     name: "phone",
                     required: true,

@@ -3,6 +3,8 @@
 import React, { useState } from "react";
 import { submitForm } from "@/lib/forms/client/submitForm";
 import { useTurnstile, CAPTCHA_MISSING_MESSAGE } from "@/components/forms/useTurnstile";
+import CountryPhoneInput, { toInternational } from "@/components/forms/CountryPhoneInput";
+import { phoneNumberError, type PhoneCountry } from "@/lib/forms/phone-rules";
 
 const FinalCTA = () => {
   const [formData, setFormData] = useState({
@@ -15,6 +17,8 @@ const FinalCTA = () => {
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [error, setError] = useState("");
   const captcha = useTurnstile();
+  // Country chosen in the phone picker; sets how many digits the number needs.
+  const [phoneCountry, setPhoneCountry] = useState<PhoneCountry>();
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setFormData({
@@ -25,6 +29,11 @@ const FinalCTA = () => {
 
 const handleSubmit = async (e: React.FormEvent) => {
   e.preventDefault();
+  const phoneError = phoneNumberError(formData.phone, phoneCountry, "Phone number", { optional: true });
+  if (phoneError) {
+    setError(phoneError);
+    return;
+  }
   if (!captcha.token) {
     setError(CAPTCHA_MISSING_MESSAGE);
     return;
@@ -35,7 +44,7 @@ const handleSubmit = async (e: React.FormEvent) => {
     setIsSubmitting(true);
 
     await submitForm("real-estate-audit", {
-      fields: { ...formData, lookingFor: "Real estate automation audit" },
+      fields: { ...formData, phone: toInternational(formData.phone, phoneCountry), lookingFor: "Real estate automation audit" },
       captchaToken: captcha.token,
     });
 
@@ -202,16 +211,17 @@ const handleSubmit = async (e: React.FormEvent) => {
                     </div>
                     
                     <div>
-                      <label className="block text-gray-700 text-sm font-medium mb-2">
+                      <p className="block text-gray-700 text-sm font-medium mb-2">
                         Phone number
-                      </label>
-                      <input
-                        type="tel"
-                        name="phone"
+                      </p>
+                      <CountryPhoneInput
                         value={formData.phone}
-                        onChange={handleChange}
-                        className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:outline-none focus:border-[#3498db] focus:ring-2 focus:ring-[#3498db]/20 transition-all duration-200"
-                        placeholder="(555) 123-4567"
+                        onChange={(phone, country) => {
+                          setFormData((prev) => ({ ...prev, phone }));
+                          setPhoneCountry(country);
+                        }}
+                        inputClassName="!rounded-xl !border !border-gray-200 !bg-white !py-3 !pr-4 !text-base !leading-6 !transition-all !duration-200 focus:!border-[#3498db] focus:!ring-2 focus:!ring-[#3498db]/20"
+                        buttonClassName="!rounded-l-xl !border-gray-200 !bg-white"
                       />
                     </div>
 

@@ -7,6 +7,8 @@ import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { submitForm } from '@/lib/forms/client/submitForm';
 import { useTurnstile, CAPTCHA_MISSING_MESSAGE } from "@/components/forms/useTurnstile";
+import CountryPhoneInput, { toInternational } from "@/components/forms/CountryPhoneInput";
+import { phoneNumberError, type PhoneCountry } from "@/lib/forms/phone-rules";
 
 
 export default function FloatingConsultDrawer({
@@ -29,6 +31,8 @@ export default function FloatingConsultDrawer({
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState('');
   const captcha = useTurnstile();
+  // Country chosen in the phone picker; sets how many digits the number needs.
+  const [phoneCountry, setPhoneCountry] = useState<PhoneCountry>();
   const router = useRouter();
 
   useEffect(() => {
@@ -67,6 +71,11 @@ export default function FloatingConsultDrawer({
       setError('All fields are required');
       return;
     }
+    const phoneError = phoneNumberError(form.phone, phoneCountry, 'Phone number');
+    if (phoneError) {
+      setError(phoneError);
+      return;
+    }
     if (!captcha.token) {
       setError(CAPTCHA_MISSING_MESSAGE);
       return;
@@ -77,7 +86,7 @@ export default function FloatingConsultDrawer({
 
     try {
       await submitForm('mobile-consultation', {
-        fields: { name: form.name, email: form.email, phone: form.phone, lookingFor: 'Free consultation', message: form.message },
+        fields: { name: form.name, email: form.email, phone: toInternational(form.phone, phoneCountry), lookingFor: 'Free consultation', message: form.message },
         captchaToken: captcha.token,
       });
 
@@ -165,14 +174,16 @@ export default function FloatingConsultDrawer({
                 placeholder="Your Name*"
                 className="px-3 py-2 rounded-md text-sm bg-white text-black focus:outline-none focus:ring-2 focus:ring-yellow-400"
               />
-              <input
-                name="phone"
-                type="tel"
-                required
+              <CountryPhoneInput
                 value={form.phone}
-                onChange={handleChange}
+                onChange={(phone, country) => {
+                  setForm((prev) => ({ ...prev, phone }));
+                  setPhoneCountry(country);
+                }}
+                required
                 placeholder="Your Phone*"
-                className="px-3 py-2 rounded-md text-sm bg-white text-black focus:outline-none focus:ring-2 focus:ring-yellow-400"
+                inputClassName="!rounded-md !border-0 !bg-white !py-2 !pr-3 !text-sm !leading-5 !text-black focus:!ring-2 focus:!ring-yellow-400"
+                buttonClassName="!rounded-l-md !border-0 !bg-white"
               />
               <input
                 name="email"

@@ -6,6 +6,9 @@ import { Turnstile, type TurnstileInstance } from "@marsidev/react-turnstile";
 import { TURNSTILE_SITE_KEY } from "./TurnstileWidget";
 import { FormSubmitError, submitForm } from "@/lib/forms/client/submitForm";
 import { markConversion } from "@/lib/forms/client/conversion";
+import PhoneInput, { type CountryData } from "react-phone-input-2";
+import "react-phone-input-2/lib/style.css";
+import { phoneNumberError, type PhoneCountry } from "@/lib/forms/phone-rules";
 
 type Errors = {
   name?: string;
@@ -17,7 +20,6 @@ type Errors = {
 };
 
 const validateEmail = (value: string) => /^\S+@\S+\.\S+$/.test(value.trim());
-const validatePhone = (value: string) => /^[0-9+\s()\-]{7,20}$/.test(value.trim());
 
 type HeroContactFormProps = {
   variant?: "default" | "blue";
@@ -48,6 +50,11 @@ export default function HeroContactForm({ variant = "default", pageName, heading
     ? "w-full rounded-xl border border-white/30 bg-white px-[clamp(0.75rem,1vw,1rem)] py-[clamp(0.55rem,0.8vw,0.85rem)] text-[clamp(0.75rem,0.9vw,0.95rem)] text-black placeholder:text-gray-500"
     : "w-full rounded-xl border border-white/20 bg-white/5 px-[clamp(0.75rem,1vw,1rem)] py-[clamp(0.55rem,0.8vw,0.85rem)] text-[clamp(0.75rem,0.9vw,0.95rem)] text-white placeholder:text-white/50";
 
+  // react-phone-input-2 ships its own input styles, so these need "!" to win.
+  const phoneInputClass = isBlueVariant
+    ? "!w-full !h-auto !leading-[18px] !rounded-xl !border !border-white/30 !bg-white !py-[clamp(0.55rem,0.8vw,0.85rem)] !pl-14 !pr-[clamp(0.75rem,1vw,1rem)] !text-[clamp(0.75rem,0.9vw,0.95rem)] !text-black"
+    : "!w-full !h-auto !leading-[18px] !rounded-xl !border !border-white/20 !bg-white/5 !py-[clamp(0.55rem,0.8vw,0.85rem)] !pl-14 !pr-[clamp(0.75rem,1vw,1rem)] !text-[clamp(0.75rem,0.9vw,0.95rem)] !text-white";
+
   const errorClass = isBlueVariant
     ? "text-[clamp(0.72rem,0.88vw,0.9rem)] text-rose-100"
     : "text-[clamp(0.72rem,0.88vw,0.9rem)] text-rose-300";
@@ -56,7 +63,8 @@ export default function HeroContactForm({ variant = "default", pageName, heading
   const router = useRouter();
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
-  const [phone, setPhone] = useState("");
+  const [phone, setPhone] = useState(""); // digits, country code first
+  const [phoneCountry, setPhoneCountry] = useState<PhoneCountry>();
   const [lookingFor, setLookingFor] = useState("");
   const [turnstileToken, setTurnstileToken] = useState("");
   const turnstileRef = useRef<TurnstileInstance | undefined>(undefined);
@@ -72,8 +80,8 @@ export default function HeroContactForm({ variant = "default", pageName, heading
     if (!name.trim()) nextErrors.name = "Name is required.";
     if (!email.trim()) nextErrors.email = "Email is required.";
     else if (!validateEmail(email)) nextErrors.email = "Please enter a valid email address.";
-    if (!phone.trim()) nextErrors.phone = "Contact number is required.";
-    else if (!validatePhone(phone)) nextErrors.phone = "Please enter a valid contact number.";
+    const phoneError = phoneNumberError(phone, phoneCountry);
+    if (phoneError) nextErrors.phone = phoneError;
     if (!turnstileToken) nextErrors.captcha = "Please complete the verification above the button.";
 
     if (Object.keys(nextErrors).length > 0) {
@@ -85,7 +93,7 @@ export default function HeroContactForm({ variant = "default", pageName, heading
     setLoading(true);
     try {
       await submitForm("hero-form", {
-        fields: { name, email, phone, lookingFor },
+        fields: { name, email, phone: `+${phone}`, lookingFor },
         details: { Service: pageName },
         captchaToken: turnstileToken,
       });
@@ -141,16 +149,29 @@ export default function HeroContactForm({ variant = "default", pageName, heading
         />
         {errors.email && <p className={errorClass}>{errors.email}</p>}
 
-        <input
-          type="tel"
-          name="phone"
-          autoComplete="tel"
+        <PhoneInput
+          country="us"
+          preferredCountries={["us", "gb", "ca", "au", "ae", "pk"]}
+          enableSearch
+          countryCodeEditable={false}
           value={phone}
-          onChange={(e) => setPhone(e.target.value)}
+          onChange={(value, data) => {
+            setPhone(value);
+            const country = data as Partial<CountryData>;
+            setPhoneCountry(country.dialCode ? country : undefined);
+          }}
+          onMount={(value, data) => {
+            const country = data as Partial<CountryData>;
+            if (country.dialCode) setPhoneCountry(country);
+          }}
+          inputProps={{ name: "phone", autoComplete: "tel", "aria-label": "Contact Number", "aria-invalid": !!errors.phone }}
           placeholder="Contact Number"
-          aria-label="Contact Number"
-          aria-invalid={!!errors.phone}
-          className={inputClass}
+          specialLabel=""
+          containerClass="hero-phone !w-full"
+          inputClass={phoneInputClass}
+          buttonClass={isBlueVariant ? "!rounded-l-xl !border-white/30 !bg-white" : "hero-phone-flag !rounded-l-xl !border-white/20 !bg-transparent"}
+          dropdownClass="!text-black !rounded-lg"
+          searchClass="!w-[90%]"
         />
         {errors.phone && <p className={errorClass}>{errors.phone}</p>}
 

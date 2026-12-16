@@ -3,7 +3,8 @@
 import { useRef, useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import type { TurnstileInstance } from "@marsidev/react-turnstile";
-import PhoneInput from 'react-phone-input-2';
+import PhoneInput, { type CountryData } from 'react-phone-input-2';
+import { phoneNumberError, type PhoneCountry } from '@/lib/forms/phone-rules';
 import 'react-phone-input-2/lib/style.css';
 import dynamic from "next/dynamic";
 import { submitForm } from "@/lib/forms/client/submitForm";
@@ -44,12 +45,13 @@ export default function FooterContactForm() {
     return "";
   };
 
-  const validateContactNumber = (number: string) => {
-    const phoneRegex = /^[\d+\-\s]{7,20}$/;
-    if (!number) return "Contact number is required";
-    if (!phoneRegex.test(number)) return "Enter a valid contact number.";
-    return "";
+  // Country chosen in the phone picker; sets how many digits the number needs.
+  const phoneCountryRef = useRef<PhoneCountry>();
+  const rememberPhoneCountry = (data: CountryData | object) => {
+    if ("dialCode" in data) phoneCountryRef.current = data;
   };
+
+  const validateContactNumber = (number: string) => phoneNumberError(number, phoneCountryRef.current, "Contact number");
 
   const validateField = (name: string, value: string) => {
     switch (name) {
@@ -75,7 +77,8 @@ export default function FooterContactForm() {
     }
   };
 
-  const handlePhoneChange = (value: string) => {
+  const handlePhoneChange = (value: string, data: CountryData | object) => {
+    rememberPhoneCountry(data);
     setValues(prev => ({ ...prev, contact_number: value }));
     if (touched.contact_number) {
       const error = validateContactNumber(value);
@@ -179,7 +182,7 @@ export default function FooterContactForm() {
           fields: {
             name: values.name,
             email: values.email,
-            phone: values.contact_number,
+            phone: `+${values.contact_number.replace(/\D/g, "")}`,
             lookingFor: values.looking,
             message: values.message,
           },
@@ -243,6 +246,7 @@ export default function FooterContactForm() {
           </div>
           <div className="mt-4">
             <PhoneInput
+              onMount={(_value, data) => rememberPhoneCountry(data)}
               country={'us'}
               value={values.contact_number}
               onChange={handlePhoneChange}

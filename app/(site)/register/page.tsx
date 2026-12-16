@@ -9,6 +9,9 @@ import { useSearchParams, useRouter } from "next/navigation";
 import type { TurnstileInstance } from "@marsidev/react-turnstile";
 import TurnstileWidget from "@/components/forms/TurnstileWidget";
 import { submitForm } from "@/lib/forms/client/submitForm";
+import { markConversion } from "@/lib/forms/client/conversion";
+import CountryPhoneInput, { toInternational } from "@/components/forms/CountryPhoneInput";
+import { phoneNumberError, type PhoneCountry } from "@/lib/forms/phone-rules";
 
 type Fields = { name: string; phone: string; email: string; details: string };
 const EMPTY: Fields = { name: "", phone: "", email: "", details: "" };
@@ -22,6 +25,8 @@ function RegisterForm() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const captchaRef = useRef<TurnstileInstance | undefined>();
+  // Country chosen in the phone picker; sets how many digits the number needs.
+  const [phoneCountry, setPhoneCountry] = useState<PhoneCountry>();
 
   const handleChange = (e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
     setFields((prev) => ({ ...prev, [e.target.name]: e.target.value }));
@@ -29,6 +34,11 @@ function RegisterForm() {
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     setError("");
+    const phoneError = phoneNumberError(fields.phone, phoneCountry, "Phone number");
+    if (phoneError) {
+      setError(phoneError);
+      return;
+    }
     if (!captchaToken) {
       setError("Please complete the verification above.");
       return;
@@ -40,7 +50,7 @@ function RegisterForm() {
         fields: {
           name: fields.name,
           email: fields.email,
-          phone: fields.phone,
+          phone: toInternational(fields.phone, phoneCountry),
           lookingFor: packageName || "Registration inquiry",
           message: fields.details,
         },
@@ -48,6 +58,8 @@ function RegisterForm() {
         captchaToken,
       });
       setFields(EMPTY);
+      // /thankyou records the conversion.
+      markConversion("registration", fields.name);
       router.push("/thankyou");
     } catch (submitError) {
       console.error("Registration failed:", submitError);
@@ -93,16 +105,17 @@ function RegisterForm() {
               />
             </div>
 
-            <div className="mb-4">
-              <input
-                type="tel"
-                name="phone"
-                placeholder="Phone Number *"
-                aria-label="Phone number"
+            <div className="mb-4 mt-1">
+              <CountryPhoneInput
                 value={fields.phone}
-                onChange={handleChange}
-                className="block w-full p-2 border rounded-lg mt-1 focus:ring focus:ring-blue-300"
+                onChange={(phone, country) => {
+                  setFields((prev) => ({ ...prev, phone }));
+                  setPhoneCountry(country);
+                }}
                 required
+                placeholder="Phone Number *"
+                inputClassName="!rounded-lg !border !border-gray-200 !py-2 !pr-2 !text-base !leading-6 focus:!ring focus:!ring-blue-300"
+                buttonClassName="!rounded-l-lg !border-gray-200 !bg-white"
               />
             </div>
 

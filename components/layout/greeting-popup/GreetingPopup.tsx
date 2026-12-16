@@ -7,7 +7,8 @@ import type { ChangeEvent, FocusEvent, FormEvent, MouseEvent } from "react";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import type { TurnstileInstance } from "@marsidev/react-turnstile";
-import PhoneInput from "react-phone-input-2";
+import PhoneInput, { type CountryData } from "react-phone-input-2";
+import type { PhoneCountry } from "@/lib/forms/phone-rules";
 import "react-phone-input-2/lib/style.css";
 import { POPUP_CONTENT, TIMINGS, markPopupSeen } from "./content";
 import { submitForm } from "@/lib/forms/client/submitForm";
@@ -102,16 +103,22 @@ export default function GreetingPopup() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [isVisible, closePopup]);
 
+  // Country chosen in the phone picker; sets how many digits the number needs.
+  const phoneCountryRef = useRef<PhoneCountry>();
+  const rememberPhoneCountry = (data: CountryData | object) => {
+    if ("dialCode" in data) phoneCountryRef.current = data;
+  };
+
   const updateField = (field: keyof FormValues, value: string | boolean) => {
     setValues((prev) => ({ ...prev, [field]: value }));
     if (field !== "subscribe" && touched[field]) {
-      setErrors((prev) => ({ ...prev, [field]: validateField(field, value as string) }));
+      setErrors((prev) => ({ ...prev, [field]: validateField(field, value as string, phoneCountryRef.current) }));
     }
   };
 
   const touchField = (field: RequiredField, value: string) => {
     setTouched((prev) => ({ ...prev, [field]: true }));
-    setErrors((prev) => ({ ...prev, [field]: validateField(field, value) }));
+    setErrors((prev) => ({ ...prev, [field]: validateField(field, value, phoneCountryRef.current) }));
   };
 
   const handleInputChange = (event: ChangeEvent<HTMLInputElement>) => {
@@ -138,7 +145,7 @@ export default function GreetingPopup() {
     setStatus(null);
 
     setTouched(Object.fromEntries(REQUIRED_FIELDS.map((field) => [field, true])));
-    const formErrors = validateForm(values);
+    const formErrors = validateForm(values, phoneCountryRef.current);
     setErrors(formErrors);
     if (Object.keys(formErrors).length > 0) return;
 
@@ -156,7 +163,7 @@ export default function GreetingPopup() {
           fields: {
             name: values.name,
             email: values.email,
-            phone: values.contact_number,
+            phone: `+${values.contact_number.replace(/\D/g, "")}`,
             lookingFor: values.looking,
             message: values.subscribe ? "Newsletter subscription via popup" : "Popup form submission",
             newsletterOptIn: values.subscribe,
@@ -260,7 +267,11 @@ export default function GreetingPopup() {
                 <PhoneInput
                   country="us"
                   value={values.contact_number}
-                  onChange={(value) => updateField("contact_number", value)}
+                  onMount={(_value, data) => rememberPhoneCountry(data)}
+                  onChange={(value, data) => {
+                    rememberPhoneCountry(data);
+                    updateField("contact_number", value);
+                  }}
                   onBlur={() => touchField("contact_number", values.contact_number)}
                   inputClass={`!w-full !text-sm !py-1.5 !px-2 !shadow-md !bg-white !border rounded-md outline-none ${
                     phoneError ? "!border-red-400" : "!border-gray-400"

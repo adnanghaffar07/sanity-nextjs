@@ -5,7 +5,8 @@ import { useRouter } from "next/navigation";
 import type { TurnstileInstance } from "@marsidev/react-turnstile";
 import dynamic from "next/dynamic";
 import { submitForm } from "@/lib/forms/client/submitForm";
-import PhoneInput from 'react-phone-input-2';
+import PhoneInput, { type CountryData } from 'react-phone-input-2';
+import { phoneNumberError, type PhoneCountry } from '@/lib/forms/phone-rules';
 import 'react-phone-input-2/lib/style.css';
 
 const DynamicRecaptcha = dynamic(() => import("@/components/forms/TurnstileWidget"), {
@@ -44,12 +45,13 @@ export default function ConsultationForm() {
     return "";
   };
 
-  const validatePhone = (phone: string): string => {
-    const phoneRegex = /^[\d+\-\s]{7,20}$/;
-    if (!phone) return "Contact number is required";
-    if (!phoneRegex.test(phone)) return "Enter a valid contact number";
-    return "";
+  // Country chosen in the phone picker; sets how many digits the number needs.
+  const phoneCountryRef = useRef<PhoneCountry>();
+  const rememberPhoneCountry = (data: CountryData | object) => {
+    if ("dialCode" in data) phoneCountryRef.current = data;
   };
+
+  const validatePhone = (number: string) => phoneNumberError(number, phoneCountryRef.current, "Contact number");
 
   const validateField = (name: string, value: string): string => {
     switch (name) {
@@ -93,7 +95,8 @@ export default function ConsultationForm() {
     }
   };
 
-  const handlePhoneChange = (value: string) => {
+  const handlePhoneChange = (value: string, data: CountryData | object) => {
+    rememberPhoneCountry(data);
     setValues(prev => ({ ...prev, phone: value }));
     if (touched.phone) {
       const error = validatePhone(value);
@@ -181,7 +184,7 @@ export default function ConsultationForm() {
           fields: {
             name: values.name,
             email: values.email,
-            phone: values.phone,
+            phone: `+${values.phone.replace(/\D/g, "")}`,
             lookingFor: values.what_are_you_looking_for,
             message: values.message,
           },
@@ -245,6 +248,7 @@ export default function ConsultationForm() {
           </div>
           <div className="mt-4">
             <PhoneInput
+              onMount={(_value, data) => rememberPhoneCountry(data)}
               country={'us'}
               value={values.phone}
               onChange={handlePhoneChange}

@@ -3,6 +3,8 @@
 import { useState } from "react";
 import { submitForm } from "@/lib/forms/client/submitForm";
 import { useTurnstile, CAPTCHA_MISSING_MESSAGE } from "@/components/forms/useTurnstile";
+import CountryPhoneInput, { toInternational } from "@/components/forms/CountryPhoneInput";
+import { phoneNumberError, type PhoneCountry } from "@/lib/forms/phone-rules";
 import { 
   Send,
   CheckCircle,
@@ -34,6 +36,8 @@ const ContactFormSection = () => {
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const captcha = useTurnstile();
+  // Country chosen in the phone picker; sets how many digits the number needs.
+  const [phoneCountry, setPhoneCountry] = useState<PhoneCountry>();
   const [submitStatus, setSubmitStatus] = useState<{
     type: 'success' | 'error' | null;
     message: string;
@@ -49,6 +53,11 @@ const ContactFormSection = () => {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    const phoneError = phoneNumberError(formData.phone, phoneCountry, 'Phone number', { optional: true });
+    if (phoneError) {
+      setSubmitStatus({ type: 'error', message: phoneError });
+      return;
+    }
     if (!captcha.token) {
       setSubmitStatus({ type: 'error', message: CAPTCHA_MISSING_MESSAGE });
       return;
@@ -62,7 +71,7 @@ const ContactFormSection = () => {
           firstName: formData.firstName,
           lastName: formData.lastName,
           email: formData.email,
-          phone: formData.phone,
+          phone: toInternational(formData.phone, phoneCountry),
           company: formData.company,
           lookingFor: formData.industry,
           message: formData.challenge,
@@ -228,13 +237,15 @@ const ContactFormSection = () => {
                   />
                 </div>
                 <div>
-                  <input
-                    type="tel"
-                    name="phone"
+                  <CountryPhoneInput
                     value={formData.phone}
-                    onChange={handleInputChange}
-                    className="w-full px-3 py-2 text-sm border border-gray-200 rounded-lg focus:outline-none focus:border-[#1d92fb] focus:ring-1 focus:ring-[#1d92fb]/20 transition-all bg-gray-50/50"
+                    onChange={(phone, country) => {
+                      setFormData(prev => ({ ...prev, phone }));
+                      setPhoneCountry(country);
+                    }}
                     placeholder="Phone (optional)"
+                    inputClassName="!rounded-lg !border !border-gray-200 !bg-gray-50/50 !py-2 !pr-3 !text-sm !leading-5 !transition-all focus:!border-[#1d92fb] focus:!ring-1 focus:!ring-[#1d92fb]/20"
+                    buttonClassName="!rounded-l-lg !border-gray-200 !bg-gray-50"
                   />
                 </div>
               </div>

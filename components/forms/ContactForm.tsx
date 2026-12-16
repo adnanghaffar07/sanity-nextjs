@@ -4,6 +4,8 @@ import { useRef, useState } from 'react';
 import type { TurnstileInstance } from '@marsidev/react-turnstile';
 import { submitForm } from '@/lib/forms/client/submitForm';
 import TurnstileWidget from './TurnstileWidget';
+import CountryPhoneInput, { toInternational } from './CountryPhoneInput';
+import { phoneNumberError, type PhoneCountry } from '@/lib/forms/phone-rules';
 
 type FormState = {
   name: string;
@@ -31,6 +33,8 @@ export default function ContactForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [captchaToken, setCaptchaToken] = useState('');
   const captchaRef = useRef<TurnstileInstance | undefined>();
+  // Country chosen in the phone picker; sets how many digits the number needs.
+  const [phoneCountry, setPhoneCountry] = useState<PhoneCountry>();
 
   const handleChange = (event: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     const { name, value } = event.target;
@@ -41,13 +45,19 @@ export default function ContactForm() {
     event.preventDefault();
     setStatus({ type: null, message: '' });
 
-    if (!formData.name.trim() || !formData.email.trim() || !formData.phone.trim() || !formData.company.trim() || !formData.message.trim()) {
+    if (!formData.name.trim() || !formData.email.trim() || !formData.company.trim() || !formData.message.trim()) {
       setStatus({ type: 'error', message: 'Please complete all required fields before submitting.' });
       return;
     }
 
     if (!validateEmail(formData.email)) {
       setStatus({ type: 'error', message: 'Please enter a valid email address.' });
+      return;
+    }
+
+    const phoneError = phoneNumberError(formData.phone, phoneCountry, 'Phone number');
+    if (phoneError) {
+      setStatus({ type: 'error', message: phoneError });
       return;
     }
 
@@ -63,7 +73,7 @@ export default function ContactForm() {
         fields: {
           name: formData.name,
           email: formData.email,
-          phone: formData.phone,
+          phone: toInternational(formData.phone, phoneCountry),
           company: formData.company,
           lookingFor: formData.inquiryType,
           message: formData.message,
@@ -125,18 +135,22 @@ export default function ContactForm() {
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2">
-          <label className="block">
+          {/* Not a <label>: it would send clicks in the country list to the text box. */}
+          <div className="block">
             <span className="text-sm font-semibold text-slate-700">Phone</span>
-            <input
-              type="tel"
-              name="phone"
-              value={formData.phone}
-              onChange={handleChange}
-              required
-              className="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-100"
-              placeholder="+1 555 123 4567"
-            />
-          </label>
+            <div className="mt-2">
+              <CountryPhoneInput
+                value={formData.phone}
+                onChange={(phone, country) => {
+                  setFormData(prev => ({ ...prev, phone }));
+                  setPhoneCountry(country);
+                }}
+                required
+                inputClassName="!rounded-2xl !border !border-slate-200 !bg-slate-50 !py-3 !pr-4 !text-sm !leading-5 !text-slate-900 !transition focus:!border-sky-500 focus:!ring-2 focus:!ring-sky-100"
+                buttonClassName="!rounded-l-2xl !border-slate-200 !bg-slate-50"
+              />
+            </div>
+          </div>
           <label className="block">
             <span className="text-sm font-semibold text-slate-700">Inquiry Type</span>
             <select

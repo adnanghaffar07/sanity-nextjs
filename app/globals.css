@@ -437,3 +437,20 @@ body {
 .animate-scroll {
   animation: scroll 25s linear infinite;
 }
+/* Hero form phone picker on the dark glass card: keep the flag button see-through,
+   with a light hover, and the open/selected state readable. */
+.hero-phone .hero-phone-flag .selected-flag,
+.hero-phone .hero-phone-flag.open .selected-flag {
+  background: transparent;
+  border-radius: 0.75rem 0 0 0.75rem;
+}
+.hero-phone .hero-phone-flag .selected-flag:hover,
+.hero-phone .hero-phone-flag .selected-flag:focus {
+  background: rgb(255 255 255 / 0.1);
+}
+.hero-phone .hero-phone-flag .selected-flag .arrow {
+  border-top-color: rgb(255 255 255 / 0.7);
+}
+.hero-phone .hero-phone-flag.open .selected-flag .arrow {
+  border-bottom-color: rgb(255 255 255 / 0.7);
+}

@@ -9,6 +9,7 @@ import { randomUUID } from "crypto";
 import { privateId, serverClient } from "@/sanity/lib/server-client";
 import { verifyTurnstileToken } from "./turnstile";
 import { isLikelyValidGhlPhone, normalizePhoneForGhl } from "./phone";
+import { isPlausibleInternationalNumber } from "@/lib/forms/phone-rules";
 import { FORMS, detectClientType, isFormId, type ClientType, type FormId } from "@/lib/forms/catalog";
 import type { FormSubmissionResponse, StandardFields, SubmissionContext } from "@/lib/forms/types";
 import { FORM_DEFINITIONS } from "./definitions";
@@ -130,6 +131,9 @@ function validate(form: FormId, submission: NormalizedSubmission): Record<string
     if (!value) errors[field] = "This field is required.";
   }
   if (submission.email && !EMAIL_PATTERN.test(submission.email)) errors.email = "Please enter a valid email address.";
+  if (FORM_DEFINITIONS[form].internationalPhone && submission.phone && !isPlausibleInternationalNumber(submission.phone)) {
+    errors.phone = "Please enter a valid phone number with its country code.";
+  }
   return errors;
 }
 

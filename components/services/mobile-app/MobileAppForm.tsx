@@ -1,8 +1,9 @@
 'use client';
 
 import { useFormik } from "formik";
-import { useState } from "react";
-import PhoneInput from "react-phone-input-2";
+import { useRef, useState } from "react";
+import PhoneInput, { type CountryData } from "react-phone-input-2";
+import { phoneNumberError, type PhoneCountry } from "@/lib/forms/phone-rules";
 import "react-phone-input-2/lib/style.css";
 import { useRouter } from 'next/navigation';
 import { submitForm } from "@/lib/forms/client/submitForm";
@@ -16,6 +17,12 @@ export default function MobileAppForm() {
   const captcha = useTurnstile();
   const [errorCaptcha, setErrorCaptcha] = useState("");
 
+  // Country chosen in the phone picker; sets how many digits the number needs.
+  const phoneCountryRef = useRef<PhoneCountry>();
+  const rememberPhoneCountry = (data: CountryData | object) => {
+    if ("dialCode" in data) phoneCountryRef.current = data;
+  };
+
   const formik = useFormik({
     initialValues: {
       name: "",
@@ -26,7 +33,8 @@ export default function MobileAppForm() {
     },
     validate: (values) => {
       const errors: Record<string, string> = {};
-      if (!values.contact_number) errors.contact_number = "Phone number is required";
+      const phoneError = phoneNumberError(values.contact_number, phoneCountryRef.current, "Phone number");
+      if (phoneError) errors.contact_number = phoneError;
       return errors;
     },
     onSubmit: async (values, { resetForm }) => {
@@ -42,7 +50,7 @@ export default function MobileAppForm() {
           fields: {
             name: values.name,
             email: values.email,
-            phone: values.contact_number,
+            phone: `+${values.contact_number.replace(/\D/g, "")}`,
             lookingFor: values.looking,
             message: values.message,
           },
@@ -80,7 +88,11 @@ export default function MobileAppForm() {
           <PhoneInput
             country={"us"}
             value={formik.values.contact_number}
-            onChange={(value) => formik.setFieldValue("contact_number", value)}
+            onMount={(_value, data) => rememberPhoneCountry(data)}
+            onChange={(value, data) => {
+              rememberPhoneCountry(data);
+              formik.setFieldValue("contact_number", value);
+            }}
             inputClass="!w-full border-2 px-4 py-2 rounded-lg !text-black !text-sm focus:outline-none focus:ring-2 focus:ring-yellow-400"
             containerClass="!w-full"
             buttonClass="!bg-white !border-gray-300"
